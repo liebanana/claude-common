@@ -20,8 +20,15 @@ Legend: 🟢 ready · 🟡 experimental · 🔬 from external research (see `res
 - 🟢 **Scan the current session for a reusable, general learning and open a PR to claude-common** → `.claude/commands/contribute-to-common.md` · _contribution, pr, session_
 
 ## Save tokens / work efficiently
+- 🟡 **Coordinator playbook for the main agent - request-to-publish cycle, delegate or do it inline, model per task, CPU-bound agent cap, branch rules for agent prompts, wip backups, safe pause** → `skills/orchestrate-agents/SKILL.md` · _skill, orchestration, subagents, git, models, integration, workflow_
+- 🟢 **Dependency-free validator for a docs/REQUESTS.md ledger: consecutive ids, ISO dates in order, allowed states, quote length, and an Open list equal to the rows not closed** → `scripts/request-ledger-check.py` · _ledger, requests, validation, markdown_
+- 🟡 **Gate before building - research indexed, spec decided with sources, user questions asked once together and answered, plan with tests and done criterion; research requests end in a document, not code** → `skills/definition-gate/SKILL.md` · _skill, workflow, spec, planning, research, agents_
 - 🟢 **Long/background jobs get reaped — chunk with incremental output and bake into an invokable script** → `docs/long-running-jobs.md` · _practices, reliability, tokens_
+- 🟢 **Merge agent branches in a clean detached worktree, run a configurable verify command, push only if it passes, keep a red branch for review** → `scripts/integrate-branches.sh` · _git, merge, ci, agents, worktree_
+- 🟡 **Per-project request ledger (docs/REQUESTS.md) - every user request recorded with its literal quote the same turn, closed only when the user can try it by default; validator script keeps the format honest** → `skills/request-ledger/SKILL.md` · _skill, requests, ledger, communication, accountability_
+- 🟢 **Resolve git merge conflicts in append-only Markdown files by keeping both sides (ours first); refuses non-.md files and leftover markers** → `scripts/md-union.py` · _git, merge, markdown, conflicts_
 - 🟢 **Token-thrift & effectiveness playbook (model choice, scripts-over-reruns, context hygiene)** → `docs/token-thrift.md` · _tokens, practices_
+- 🟢 **Validate the questions block of a document (one recommended option first, 2-4 options, unique ids, optional required sources) and emit ArtifactData batch files for skills/decisions-page** → `scripts/decisions-batch-check.py` · _decisions, questions, validation, artifact, db_
 
 ## Design & UI fidelity
 - 🟢 **Drive Google Stitch programmatically via mcp__stitch__* tools (design system + screen generation) instead of the web UI, with the token-cost trap and error-handling gotchas that aren't obvious from the tool schemas** → `docs/stitch-mcp-workflow.md` · _stitch, mcp, design-system, tokens_
