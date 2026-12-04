@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-12",
+  "generated": "2026-12-04",
   "note": "Machine index. Query with jq, e.g.: jq -r '.assets[]|select(.tags|index(\"tokens\"))|.path' index.json ; jq -r '.research[]|select(.maturity==\"trending\")|.repo' index.json ; jq -r '.research[]|select((.sources|length)>1)|.repo' index.json",
   "assets": [
     {
@@ -36,6 +36,21 @@
       "tags": [
         "discovery",
         "multi-source"
+      ]
+    },
+    {
+      "id": "integrate-branches",
+      "kind": "script",
+      "path": "scripts/integrate-branches.sh",
+      "group": "Save tokens / work efficiently",
+      "intent": "Merge agent branches in a clean detached worktree, run a configurable verify command, push only if it passes, keep a red branch for review",
+      "status": "ready",
+      "tags": [
+        "git",
+        "merge",
+        "ci",
+        "agents",
+        "worktree"
       ]
     },
     {
@@ -106,6 +121,35 @@
       ]
     },
     {
+      "id": "decisions-batch-check",
+      "kind": "script",
+      "path": "scripts/decisions-batch-check.py",
+      "group": "Save tokens / work efficiently",
+      "intent": "Validate the questions block of a document (one recommended option first, 2-4 options, unique ids, optional required sources) and emit ArtifactData batch files for skills/decisions-page",
+      "status": "ready",
+      "tags": [
+        "decisions",
+        "questions",
+        "validation",
+        "artifact",
+        "db"
+      ]
+    },
+    {
+      "id": "md-union",
+      "kind": "script",
+      "path": "scripts/md-union.py",
+      "group": "Save tokens / work efficiently",
+      "intent": "Resolve git merge conflicts in append-only Markdown files by keeping both sides (ours first); refuses non-.md files and leftover markers",
+      "status": "ready",
+      "tags": [
+        "git",
+        "merge",
+        "markdown",
+        "conflicts"
+      ]
+    },
+    {
       "id": "redact",
       "kind": "script",
       "path": "scripts/redact.py",
@@ -117,6 +161,20 @@
         "secrets",
         "redaction",
         "public-repo"
+      ]
+    },
+    {
+      "id": "request-ledger-check",
+      "kind": "script",
+      "path": "scripts/request-ledger-check.py",
+      "group": "Save tokens / work efficiently",
+      "intent": "Dependency-free validator for a docs/REQUESTS.md ledger: consecutive ids, ISO dates in order, allowed states, quote length, and an Open list equal to the rows not closed",
+      "status": "ready",
+      "tags": [
+        "ledger",
+        "requests",
+        "validation",
+        "markdown"
       ]
     },
     {
@@ -299,6 +357,39 @@
       ]
     },
     {
+      "id": "definition-gate",
+      "kind": "skill",
+      "path": "skills/definition-gate/SKILL.md",
+      "group": "Save tokens / work efficiently",
+      "intent": "Gate before building - research indexed, spec decided with sources, user questions asked once together and answered, plan with tests and done criterion; research requests end in a document, not code",
+      "status": "experimental",
+      "tags": [
+        "skill",
+        "workflow",
+        "spec",
+        "planning",
+        "research",
+        "agents"
+      ]
+    },
+    {
+      "id": "orchestrate-agents",
+      "kind": "skill",
+      "path": "skills/orchestrate-agents/SKILL.md",
+      "group": "Save tokens / work efficiently",
+      "intent": "Coordinator playbook for the main agent - request-to-publish cycle, delegate or do it inline, model per task, CPU-bound agent cap, branch rules for agent prompts, wip backups, safe pause",
+      "status": "experimental",
+      "tags": [
+        "skill",
+        "orchestration",
+        "subagents",
+        "git",
+        "models",
+        "integration",
+        "workflow"
+      ]
+    },
+    {
       "id": "prepare-clear",
       "kind": "skill",
       "path": "skills/prepare-clear/SKILL.md",
@@ -326,6 +417,21 @@
         "crash-recovery",
         "handover",
         "resume"
+      ]
+    },
+    {
+      "id": "request-ledger",
+      "kind": "skill",
+      "path": "skills/request-ledger/SKILL.md",
+      "group": "Save tokens / work efficiently",
+      "intent": "Per-project request ledger (docs/REQUESTS.md) - every user request recorded with its literal quote the same turn, closed only when the user can try it by default; validator script keeps the format honest",
+      "status": "experimental",
+      "tags": [
+        "skill",
+        "requests",
+        "ledger",
+        "communication",
+        "accountability"
       ]
     },
     {
