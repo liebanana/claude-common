@@ -22,6 +22,7 @@ Legend: 🟢 ready · 🟡 experimental · 🔬 from external research (see `res
 - 🟢 **Scan the current session for a reusable, general learning and open a PR to claude-common** → `.claude/commands/contribute-to-common.md` · _contribution, pr, session_
 
 ## Save tokens / work efficiently
+- 🟢 **Concrete lessons from a long multi-agent build session — process, verification, git/LFS in cloud sessions, user communication, art pipelines, subagent hygiene and model-per-role** → `docs/lessons-long-sessions.md` · _practices, lessons, process, subagents, communication_
 - 🟡 **Coordinator playbook for the main agent - request-to-publish cycle, delegate or do it inline, model per task, CPU-bound agent cap, branch rules for agent prompts, wip backups, safe pause** → `skills/orchestrate-agents/SKILL.md` · _skill, orchestration, subagents, git, models, integration, workflow_
 - 🟢 **Dependency-free validator for a docs/REQUESTS.md ledger: consecutive ids, ISO dates in order, allowed states, quote length, and an Open list equal to the rows not closed** → `scripts/request-ledger-check.py` · _ledger, requests, validation, markdown_
 - 🟡 **Gate before building - research indexed, spec decided with sources, user questions asked once together and answered, plan with tests and done criterion; research requests end in a document, not code** → `skills/definition-gate/SKILL.md` · _skill, workflow, spec, planning, research, agents_
@@ -56,6 +57,7 @@ Legend: 🟢 ready · 🟡 experimental · 🔬 from external research (see `res
 ## Reusable Claude Code assets
 - 🟢 **Anti-over-engineering reviewer/consultant — least code that works (YAGNI → stdlib → native → existing dep → minimal custom), never at the cost of validation, security, data-loss handling or accessibility** → `.claude/agents/ponytail.md` · _agent, review, simplify, yagni_
 - 🟢 **Claude Code Stop-hook / cron wrapper that forwards a session summary (or a custom message) to Telegram via notify.sh** → `scripts/notify-hook.sh` · _notify, telegram, hooks, stop-hook_
+- 🟢 **Collect user decisions and feedback asynchronously through a claude.ai artifact backed by the db capability (questions/answers collections), with a round-closing protocol that keeps the page to pending items only** → `skills/decisions-page/SKILL.md` · _skill, decisions, artifact, async, communication, db_
 - 🟢 **Crash/cold-start recovery — rebuild truth from git and repo docs, reconcile stale checkpoints, resume real work instead of just reporting status** → `skills/rehydrate/SKILL.md` · _skill, recovery, crash-recovery, handover, resume_
 - 🟢 **Dependency-free scrubber for secret-shaped strings (API keys, GitHub/Slack/Telegram tokens, JWTs, long hex, key=value secrets) — import redact()/redact_obj() or pipe text through it before publishing** → `scripts/redact.py` · _security, secrets, redaction, public-repo_
 - 🟢 **Drain-and-checkpoint gate before a context clear/compact — persist every session-owned task so a cold session can safely rehydrate** → `skills/prepare-clear/SKILL.md` · _skill, handover, context-clear, resume, durability_
@@ -63,6 +65,7 @@ Legend: 🟢 ready · 🟡 experimental · 🔬 from external research (see `res
 - 🟡 **Findings-only audit of canonical solutions vs real code - verified, evidence-backed, deterministic-id backlog rows, no product edits** → `skills/solution-audit/SKILL.md` · _skill, audit, backlog, duplication, consistency, workflow_
 - 🟡 **Give an agent live control of Chrome DevTools (traces, network/console inspection, Puppeteer automation) via MCP** → `mcp/chrome-devtools-mcp.md` · _mcp, browser, debugging_
 - 🟢 **Grep-verify every fix you are about to claim landed (present) or was removed (absent) before it goes in a commit message, PR comment, or status report** → `skills/verify-fix-claims/SKILL.md` · _skill, verification, code-review, commit-hygiene_
+- 🟢 **Keep multi-file features consistent with a small JSON dependency graph and `scripts/impact-graph.mjs` (check + impact --why + a ratcheting test-debt baseline)** → `skills/feature-impact-graph/SKILL.md` · _skill, dependency-graph, impact-analysis, testing, consistency_
 - 🟢 **Look before you leap on a backlog — a read-only, impact-scored recap the human picks from, then execution of only the picked items through the full workflow** → `skills/backlog-by-impact/SKILL.md` · _skill, backlog, prioritization, planning, orchestration_
 - 🟢 **Move a document's open questions to a shared decisions page (artifact database) with one recommended option each, and close the round by exporting answers into the repo** → `skills/decision-questions/SKILL.md` · _skill, workflow, human-in-the-loop, artifacts, decisions_
 - 🟢 **Pause/resume ritual for long autonomous lanes — nothing needed by the next session lives in a scratchpad, a monitor or chat** → `.claude/commands/session-handover.md` · _handover, context-clear, resume, durability, orchestration_
@@ -70,6 +73,7 @@ Legend: 🟢 ready · 🟡 experimental · 🔬 from external research (see `res
 - 🟡 **Read-only, scored, decision-ready backlog recap (impact x severity + reach, never ease) that waits for the owner's pick before anything runs** → `skills/backlog-review/SKILL.md` · _skill, backlog, prioritization, recap, read-only, workflow_
 - 🟢 **Send a Telegram message from any script/cron/hook — env-driven (TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID), Markdown with plain-text fallback, no jq dependency** → `scripts/notify.sh` · _notify, telegram, cron, hooks_
 - 🟢 **SessionStart hook: warn when the repo's pinned claude-common version is behind the newest local tag** → `hooks/version-check.sh` · _hook, session-start, sync_
+- 🟢 **Stop wasted spend on paid generative APIs — prompts reviewed by a stronger model before the call, free cost checks, a cost ledger, a budget cap with stop rules, and the proxy-injected API key pattern for cloud sessions** → `skills/paid-generation-gate/SKILL.md` · _skill, cost, generation, budget, review, api-keys_
 - 🟢 **Structured, agent-emitted project status that a cross-project board can trust — never inferred from prose** → `.claude/commands/oracle-status.md` · _status, handover, oracle, coordination_
 - 🟢 **Symlink shared commands/agents into ~/.claude (and optionally a target repo)** → `install.sh` · _setup, install_
 

@@ -39,6 +39,10 @@ consumers pin to a tag via `scripts/sync-consumers.sh`.
 - `scripts/integrate-branches.sh`: merge agent branches in a clean worktree, run a configurable verify command, push only if green, keep a red branch (env-configurable; tested in `tests/integrate-branches-test.sh`).
 - `scripts/md-union.py`: resolve append-only Markdown merge conflicts by keeping both sides.
 - `scripts/decisions-batch-check.py`: validate a document's questions block (one recommended first, 2-4 options, optional required sources) and emit ArtifactData batch files for the decisions page (tested in `tests/ledger-and-decisions-test.sh`).
+- `skills/decisions-page` + `templates/decisions-page/` (decisions, reactions, triage pages; questions example): collect user decisions asynchronously via a claude.ai artifact with the `db` capability, with a round-closing protocol (export, decisions log, `open:false`, pending only, one recommended option).
+- `scripts/impact-graph.mjs` + `skills/feature-impact-graph` + `tests/impact-graph-test.sh`: typed feature dependency graph (`check`, `<id> --why`) with a ratcheting test-debt baseline.
+- `skills/paid-generation-gate`: stronger-model prompt review, free cost checks, cost ledger, budget cap, proxy-injected API key header pattern.
+- `docs/lessons-long-sessions.md`: process, CI-on-clean-clone, Git LFS in cloud sessions, communication, art pipeline, subagent hygiene, model-per-role.
 
 ### Changed
 - Directive §5 "Closing the loop": a user correction is fixed the same day with a named class and an
