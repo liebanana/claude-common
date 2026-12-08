@@ -5,6 +5,10 @@ consumers pin to a tag via `scripts/sync-consumers.sh`.
 
 ## [Unreleased]
 
+## [v1.7.0] - 2026-12-08
+
+- ways of working from consumer projects; inbound-PR review hook
+
 ### Added
 - Inbound-PR review for maintainers: a SessionStart hook (claude-common only, `.claude/hooks/inbound-prs.sh`)
   lists open PRs with mergeability, CI and a safety verdict; `scripts/pr-safety-scan.py` checks added lines for
