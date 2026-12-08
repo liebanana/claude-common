@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "goal": "claude-common as the single shared toolkit: every repo pinned to a tagged release via the consumer sync \u2014 v1.5.0 live on all 14 consumers",
-  "next_step": "Luis: push main + release v1.6.0 + sync (luis-nihongo first sync; directive \u00a74 update). Then merge the consumer PRs. Ask GitHub Support to purge orphaned SHAs 2dbc4c8/2408680.",
-  "owner": "luis",
+  "goal": "claude-common as the single shared way of working: every consumer on the newest tag; inbound PRs reviewed and merged when safe",
+  "next_step": "Owner: push main (20 commits: 9 inbound PRs integrated + inbound-PR hook), release v1.7.0, run the sync; then the agent verifies and merges the consumer PRs",
+  "owner": "human",
   "blocked_on_luis": {
     "flag": true,
-    "reason": "git push denied to agents in this repo: main is 10 commits ahead (rewritten-PR merges + changelog); release v1.6.0 pending",
-    "since": "2026-10-19"
+    "reason": "git push is denied to agents in this repo; release v1.7.0 and the consumer sync need it",
+    "since": "2026-12-08"
   },
-  "as_of": "2026-10-19T22:45:21Z",
+  "as_of": "2026-12-08T15:24:26Z",
   "session_id": "session_01Nf6tLRddey1ZRjJ1bzAAap",
   "by": "claude-interactive"
 }
