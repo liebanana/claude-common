@@ -1,7 +1,7 @@
-# GoogleChrome/modern-web-guidance-src  ·  ⭐5692  ·  adopt  ·  trending
-https://github.com/GoogleChrome/modern-web-guidance-src · triaged 2026-11-16 · seen on github-trending
+# GoogleChrome/modern-web-guidance-src  ·  ⭐10433  ·  watch  ·  emerging
+https://github.com/GoogleChrome/modern-web-guidance-src · pushed 2026-11-23 · triaged 2026-11-23 · seen on github-trending
 
-**What it is:** Chrome/Edge/Firefox/MDN-stewarded skill+CLI (search/retrieve/legacy-scan) feeding modern web-platform guidance to agents
-**Reusable for us:** Skill + npx CLI returning targeted guides on demand; fits directive §7 UI work
-**Token / effectiveness angle:** On-demand retrieval of small curated guides beats long prompts; fewer bloated legacy-JS rewrites
-**How to adopt:** Trial: npx modern-web-guidance@latest install in a UI consumer repo, record field notes
+**What it is:** Source for Chrome's Modern Web Guidance skills: web best practices and compat data for agents.
+**Reusable for us:** Candidate skill for UI repos; ship via skills/ if it proves out.
+**Token / effectiveness angle:** Cuts rework from legacy-pattern output.
+**How to adopt:** Watch; trial in a frontend consumer.

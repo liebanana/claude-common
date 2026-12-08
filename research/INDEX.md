@@ -24,8 +24,8 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [virgiliojr94/book-to-skill](research/virgiliojr94__book-to-skill.md) ⭐19833 · _trending_ · [github-trending] — Distills a book/doc into a structured Agent Skill loaded lazily by chapter, claims 24x-51x fewer tokens than dumping full doc into context
 - [cloudflare/security-audit-skill](research/cloudflare__security-audit-skill.md) ⭐18707 · _trending_ · [github-trending] — Coding-agent skill for multi-phase security audits: coverage ledger + isolated hunters + adversarial verifiers + schema-validated findings — a reusable pattern for our own security-review skill
 - [yusufkaraaslan/Skill_Seekers](research/yusufkaraaslan__Skill_Seekers.md) ⭐14506 · _stable_ · [github] — Converts documentation sites, GitHub repos, and PDFs into Claude AI skills automatically, with conflict detection and an MCP integration
+- [google-labs-code/stitch-skills](research/google-labs-code__stitch-skills.md) ⭐12146 · _trending_ · [github-trending] — Official agent skills for the Stitch MCP (design→code), Agent Skills standard
 - [Tencent/AI-Infra-Guard](research/Tencent__AI-Infra-Guard.md) ⭐5726 · _stable_ · [github-trending] — AI red-team platform with standalone MCP/skill/agent security scanner CLIs
-- [GoogleChrome/modern-web-guidance-src](research/GoogleChrome__modern-web-guidance-src.md) ⭐5692 · _trending_ · [github-trending] — Chrome/Edge/Firefox/MDN-stewarded skill+CLI (search/retrieve/legacy-scan) feeding modern web-platform guidance to agents
 - [MinishLab/semble](research/MinishLab__semble.md) ⭐5658 · _trending_ · [github] — Fast/accurate code search library for agents — ~98% fewer tokens than grep+read, CPU-only, MCP server/CLI/subagent, 200x faster indexing than a code-specialized transformer
 - [appcypher/awesome-mcp-servers](research/appcypher__awesome-mcp-servers.md) ⭐5655 · _stable_ · [github] — Curated MCP server catalog + security/sandboxing checklist
 - [multica-ai/andrej-karpathy-skills](research/multica-ai__andrej-karpathy-skills.md) ⭐4459 · _trending_ · [github-trending] — Single CLAUDE.md of 4 principles countering LLM coding pitfalls (assumptions, overengineering, drive-by edits)
@@ -42,31 +42,31 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [vitali87/code-graph-rag](research/vitali87__code-graph-rag.md) ⭐0 · _trending_ · [github-trending] — Multi-language code knowledge-graph RAG exposed as an MCP server for Claude Code to query/edit codebases
 - [lowenbjer/claude-terse](research/lowenbjer__claude-terse.md) ⭐0 · _emerging_ · [hackernews] · 25↑ — Claude Code plugin that cuts reply length ~50% by banning filler/metaphor/recap
 
-## watch (101)
+## watch (102)
 - [morluto/rea](research/morluto__rea.md) ⭐332546 · _emerging_ · [github,github-trending] — MCP for reverse engineering binaries/Electron/.NET/sites via Hopper/Ghidra/IDA
 - [NousResearch/hermes-agent](research/NousResearch__hermes-agent.md) ⭐255179 · _stable_ · [github] — Self-improving general agent that creates/improves skills from experience; model-agnostic
 - [affaan-m/ECC](research/affaan-m__ECC.md) ⭐223936 · _stable_ · [github] — Sprawling commercial cross-harness operator OS; borrow instincts/memory patterns only (star count suspect)
+- [garrytan/gstack](research/garrytan__gstack.md) ⭐142445 · _trending_ · [github] — Opinionated role-based slash-command suite (CEO/eng/QA/security/release)
 - [firecrawl/firecrawl](research/firecrawl__firecrawl.md) ⭐142071 · _stable_ · [github] — API to search/scrape/crawl the web at scale for agents (has an MCP server)
-- [garrytan/gstack](research/garrytan__gstack.md) ⭐141769 · _trending_ · [github] — Opinionated role-based Claude Code skill pack (/office-hours, /review, /qa, /autoplan, /ship), Bun-based
 - [Graphify-Labs/graphify](research/Graphify-Labs__graphify.md) ⭐128870 · _trending_ · [github] — /graphify skill: tree-sitter AST (local, no LLM) + semantic extraction into a queryable code knowledge graph
 - [msitarzewski/agency-agents](research/msitarzewski__agency-agents.md) ⭐127937 · _trending_ · [github,github-trending] — Large collection of persona-driven Claude Code/Cursor/Codex subagent prompts, installable via app or script
 - [farion1231/cc-switch](research/farion1231__cc-switch.md) ⭐111242 · _stable_ · [github] — Desktop app to switch configs/providers across Claude Code, Codex, Gemini CLI etc. (star count suspect)
 - [browser-use/browser-use](research/browser-use__browser-use.md) ⭐101719 · _stable_ · [github] — Popular library to let agents drive a browser and automate web tasks
 - [Leonxlnx/taste-skill](research/Leonxlnx__taste-skill.md) ⭐99194 · _trending_ · [github] — Anti-slop agent skills for premium frontends: art direction, reference images, browser checks
-- [Egonex-AI/Understand-Anything](research/Egonex-AI__Understand-Anything.md) ⭐92821 · _trending_ · [github] — Claude Code plugin building a multi-agent knowledge graph of a codebase with explorable dashboard
+- [Egonex-AI/Understand-Anything](research/Egonex-AI__Understand-Anything.md) ⭐93759 · _trending_ · [github] — Turn a codebase into an explorable knowledge graph
+- [cheaper-inference/OmniRoute](research/cheaper-inference__OmniRoute.md) ⭐89771 · _trending_ · [github] — Free multi-provider AI gateway with RTK+Caveman token compression
 - [D4Vinci/Scrapling](research/D4Vinci__Scrapling.md) ⭐86967 · _stable_ · [github] — Adaptive web scraping framework; ships an MCP server
 - [unclecode/crawl4ai](research/unclecode__crawl4ai.md) ⭐85366 · _stable_ · [github] — Open-source crawler producing LLM-ready markdown
 - [bytedance/deer-flow](research/bytedance__deer-flow.md) ⭐83744 · _trending_ · [github] — ByteDance long-horizon SuperAgent harness (research/code/create) v2
 - [ruvnet/ruflo](research/ruvnet__ruflo.md) ⭐76939 · _trending_ · [github,github-trending] — Agent meta-harness plugin for Claude Code/Codex: swarms, routing/policy mods, console
 - [dair-ai/Prompt-Engineering-Guide](research/dair-ai__Prompt-Engineering-Guide.md) ⭐76093 · _stable_ · [github] — Reference: prompt/context engineering, RAG, and agent guides, papers, notebooks
 - [safishamsi/graphify](research/safishamsi__graphify.md) ⭐74808 · _stable_ · [github] — Skill turning a codebase/docs into a queryable knowledge graph; overlaps codebase-memory-mcp
-- [thedaviddias/Front-End-Checklist](research/thedaviddias__Front-End-Checklist.md) ⭐74748 · _stable_ · [github] — 386-rule front-end quality checklist with hosted MCP server (11 tools) for agent audits
+- [mvanhorn/last30days-skill](research/mvanhorn__last30days-skill.md) ⭐73210 · _trending_ · [github-trending] — Research skill synthesizing Reddit/X/YouTube/HN/web into a grounded summary
 - [code-yeongyu/oh-my-openagent](research/code-yeongyu__oh-my-openagent.md) ⭐70350 · _trending_ · [github] — OmO: multi-model orchestration harness w/ memory system and workflow DAGs
 - [shareAI-lab/learn-claude-code](research/shareAI-lab__learn-claude-code.md) ⭐69240 · _stable_ · [github] — Nano Claude-Code-like agent harness built 0 to 1; reference for how the harness works
 - [DietrichGebert/ponytail](research/DietrichGebert__ponytail.md) ⭐68906 · _stable_ · [github] — Skill that biases the agent toward minimalism (best code is code you never wrote) — scope control
 - [shanraisshan/claude-code-best-practice](research/shanraisshan__claude-code-best-practice.md) ⭐68463 · _stable_ · [github] — Reference repo of Claude Code feature best-practices (subagents, commands, skills, hooks, MCP) with worked examples
 - [ComposioHQ/awesome-claude-skills](research/ComposioHQ__awesome-claude-skills.md) ⭐68181 · _stable_ · [github] — 1000+ curated production-ready Claude Skills/Plugins across coding agents, plus a 'connect-apps' plugin bridging Claude to 500+ external services
-- [mvanhorn/last30days-skill](research/mvanhorn__last30days-skill.md) ⭐66326 · _trending_ · [github] — Skill that researches a topic across Reddit/X/YT/HN, scored by engagement
 - [HKUDS/CLI-Anything](research/HKUDS__CLI-Anything.md) ⭐50849 · _trending_ · [github-trending] — Framework + registry (CLI-Hub) that wraps arbitrary software into agent-native CLIs, packaged as installable skills
 - [hesreallyhim/awesome-claude-code](research/hesreallyhim__awesome-claude-code.md) ⭐50490 · _stable_ · [github] — Large hand-picked, auto-ticker-updated directory of Claude Code skills/agents/statuslines/plugins/tooling — a meta-source for future discovery, not itself an asset
 - [aaif-goose/goose](research/aaif-goose__goose.md) ⭐50475 · _stable_ · [github] — Mature Apache-2.0 alt harness; reference for MCP/ACP patterns
@@ -93,8 +93,10 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [xerj-org/xerj](research/xerj-org__xerj.md) ⭐18784 · _experimental_ · [github] — Local Rust search engine + MCP indexing code/docs; claims 2.7x output-token cut (self-reported)
 - [wanshuiyin/Auto-claude-code-research-in-sleep](research/wanshuiyin__Auto-claude-code-research-in-sleep.md) ⭐18493 · _emerging_ · [github] — Markdown-only skills for autonomous overnight research loops with cross-model reviewers
 - [ogulcancelik/herdr](research/ogulcancelik__herdr.md) ⭐16020 · _trending_ · [github-trending] — Terminal agent-multiplexer (tmux-like) for running/monitoring multiple coding-agent sessions, with a socket API for agents
+- [backnotprop/plannotator](research/backnotprop__plannotator.md) ⭐14609 · _trending_ · [github-trending] — Annotate plans/diffs/PRs and send structured feedback to the agent
 - [ConardLi/garden-skills](research/ConardLi__garden-skills.md) ⭐11878 · _emerging_ · [github-trending] — Curated collection of production-ready Agent Skills (web-video-presentation, knowledge retrieval, image generation, etc.) for Claude Code/Cursor/Codex
 - [cloudflare/cloudflare-os](research/cloudflare__cloudflare-os.md) ⭐10864 · _emerging_ · [github-trending] — Cloudflare's open-source company AI workspace: agent chat, sandboxed gadgets, 'Gatekeepers' guardrails
+- [GoogleChrome/modern-web-guidance-src](research/GoogleChrome__modern-web-guidance-src.md) ⭐10433 · _emerging_ · [github-trending] — Skills steering coding agents to modern web-platform patterns
 - [TencentCloud/CubeSandbox](research/TencentCloud__CubeSandbox.md) ⭐9926 · _trending_ · [github-trending] — Instant, concurrent, secure sandbox service for AI agent code execution
 - [android/skills](research/android__skills.md) ⭐9792 · _emerging_ · [github-trending] — Official Android agent skills (SKILL.md) targeting areas where evals show LLMs underperform
 - [stablyai/orca](research/stablyai__orca.md) ⭐9617 · _trending_ · [github-trending] — An agent development environment (ADE) for running a fleet of parallel agents
@@ -119,7 +121,6 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [aattaran/deepclaude](research/aattaran__deepclaude.md) ⭐2259 · _emerging_ · [hackernews] · 678↑ — Swap Claude Code's model backend to DeepSeek V4 Pro/OpenRouter for lower cost, same tool loop
 - [unclebob/swarm-forge](research/unclebob__swarm-forge.md) ⭐2095 · _emerging_ · [github-trending] — tmux-based multi-agent orchestration with role pipelines (specifier/coder/refactorer/architect/QA) across git worktrees
 - [LLMQuant/quant-mind](research/LLMQuant__quant-mind.md) ⭐1913 · _emerging_ · [user-submitted] — LLM knowledge-extraction + RAG framework for quant-finance research
-- [backnotprop/plannotator](research/backnotprop__plannotator.md) ⭐1719 · _trending_ · [github-trending] — Browser review surface for agent plans/diffs with plugin hooks for Claude Code; comments go back to the agent
 - [manzaltu/claude-code-ide.el](research/manzaltu__claude-code-ide.el.md) ⭐1659 · _stable_ · [hackernews] · 782↑ — Emacs native Claude Code integration exposing editor state as MCP tools
 - [cbrock84/headcount](research/cbrock84__headcount.md) ⭐1642 · _trending_ · [github] — Company-shaped agent org (16 departments, 172 skills, each citing regulators/standards) for Claude Code/ChatGPT — notable citation-backed-skill pattern, but a vertical business-ops product, not a generic asset
 - [AMAP-ML/LongHorizon-Harness](research/AMAP-ML__LongHorizon-Harness.md) ⭐1610 · _emerging_ · [github] — arXiv-backed loop-engineering harness (plan/act/verify/checkpoint-or-recover) for long-horizon computer-use agents, native Claude Code/Codex/OpenClaw — technique reference for our session-handover and autonomy patterns
@@ -145,7 +146,7 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [TencentCloud/TencentDB-Agent-Memory](research/TencentCloud__TencentDB-Agent-Memory.md) ⭐0 · _trending_ · [github-trending] — Team-level shared agent memory hub/proxy usable by Claude Code and other agent CLIs
 - [cloudflare/browser-rendering](research/cloudflare__browser-rendering.md) ⭐0 · _experimental_ · [github] — Hosted on-demand cloud browser (Playwright/Puppeteer) for screenshots/scraping where no API exists — no MCP yet
 
-## skip (86)
+## skip (89)
 - [deepseek-ai/deepseek-harness](research/deepseek-ai__deepseek-harness.md) ⭐254250 · _emerging_ · [github] — DeepSeek's open-source plugin-architecture agent harness (developer preview)
 - [n8n-io/n8n](research/n8n-io__n8n.md) ⭐207997 · _stable_ · [github] — Fair-code visual workflow automation platform with AI nodes
 - [avelino/awesome-go](research/avelino__awesome-go.md) ⭐189205 · _stable_ · [github] — Curated list of Go libraries
@@ -157,11 +158,11 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [paperclipai/paperclip](research/paperclipai__paperclip.md) ⭐97462 · _trending_ · [github-trending] — Node/React orchestrator that runs a 'company' of AI agents with org charts, budgets, goals
 - [infiniflow/ragflow](research/infiniflow__ragflow.md) ⭐92465 · _stable_ · [github] — RAG engine with document understanding
 - [punkpeye/awesome-mcp-servers](research/punkpeye__awesome-mcp-servers.md) ⭐90048 · _stable_ · [github] — Another curated MCP server list; redundant with appcypher/awesome-mcp-servers already adopted
-- [cheaper-inference/OmniRoute](research/cheaper-inference__OmniRoute.md) ⭐87979 · _stable_ · [github] — MIT AI gateway routing across hundreds of providers/free tiers
-- [career-ops-hq/career-ops](research/career-ops-hq__career-ops.md) ⭐82987 · _stable_ · [github] — AI job-search/scoring agent
-- [microsoft/ai-agents-for-beginners](research/microsoft__ai-agents-for-beginners.md) ⭐79814 · _stable_ · [github] — 18-lesson beginner course on building agents
-- [Ebony-Vinyl/dsh-our-free-model](research/Ebony-Vinyl__dsh-our-free-model.md) ⭐77051 · _experimental_ · [github] — Unofficial plugin giving unlimited free access to frontier models via a local relay
+- [Ebony-Vinyl/dsh-our-free-model](research/Ebony-Vinyl__dsh-our-free-model.md) ⭐84827 · _experimental_ · [github] — Plugin for free unlimited frontier models in dsh
+- [career-ops-hq/career-ops](research/career-ops-hq__career-ops.md) ⭐84353 · _trending_ · [github] — AI job-search agent
+- [microsoft/ai-agents-for-beginners](research/microsoft__ai-agents-for-beginners.md) ⭐80831 · _stable_ · [github] — Beginner AI-agents course
 - [koala73/worldmonitor](research/koala73__worldmonitor.md) ⭐75183 · _trending_ · [github,github-trending] — real-time geopolitical/news intelligence dashboard
+- [thedaviddias/Front-End-Checklist](research/thedaviddias__Front-End-Checklist.md) ⭐74803 · _stable_ · [github] — Front-end quality checklist with MCP
 - [daytonaio/daytona](research/daytonaio__daytona.md) ⭐71466 · _stable_ · [github] — Sandbox infra for AI code - repo no longer maintained (moved private June 2026)
 - [ai-job-search-dev/ai-job-search](research/ai-job-search-dev__ai-job-search.md) ⭐66129 · _emerging_ · [github] — Job-application framework on Claude Code - off-mission
 - [gsd-build/get-shit-done](research/gsd-build__get-shit-done.md) ⭐64595 · _experimental_ · [github,hackernews] · 473↑ — Meta-prompting/context-engineering framework — but THIS repo is archived; dev moved to open-gsd/gsd-core
@@ -180,7 +181,9 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [agentscope-ai/agentscope](research/agentscope-ai__agentscope.md) ⭐35215 · _stable_ · [github] — Python multi-agent framework for building apps; not a Claude Code tool
 - [esengine/DeepSeek-Reasonix](research/esengine__DeepSeek-Reasonix.md) ⭐33659 · _trending_ · [github-trending] — Standalone DeepSeek-native terminal coding agent, competing harness not a Claude Code integration
 - [Gitlawb/openclaude](research/Gitlawb__openclaude.md) ⭐32900 · _trending_ · [github-trending] — Competing multi-backend coding-agent CLI
+- [meta/astryx](research/meta__astryx.md) ⭐32445 · _emerging_ · [github-trending] — React design system, agent-ready
 - [heygen-com/hyperframes](research/heygen-com__hyperframes.md) ⭐32343 · _stable_ · [github] — Write HTML, render video — agent-native video pipeline; off our token/effectiveness mission
+- [dream-num/univer](research/dream-num__univer.md) ⭐31400 · _stable_ · [github-trending] — Office (Sheets/Docs) SDK
 - [QwenLM/qwen-code](research/QwenLM__qwen-code.md) ⭐30594 · _stable_ · [github,github-trending] — Open-source multi-protocol terminal coding agent (Qwen)
 - [lyogavin/airllm](research/lyogavin__airllm.md) ⭐30515 · _stable_ · [github-trending] — Run 70B+ LLM inference on tiny GPUs via layer streaming; unrelated to Claude Code agent effectiveness
 - [calesthio/OpenMontage](research/calesthio__OpenMontage.md) ⭐29789 · _trending_ · [github-trending] — Open-source agentic video production tool
@@ -189,12 +192,12 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [google-labs-code/design.md](research/google-labs-code__design.md.md) ⭐23675 · _trending_ · [github-trending] — A format spec for describing a visual identity/design to tools
 - [zhaoxuya520/reverse-skill](research/zhaoxuya520__reverse-skill.md) ⭐23171 · _trending_ · [github-trending] — Skill router for reverse-engineering/pentesting/CTF workflows across AI coding clients
 - [Tencent/WeKnora](research/Tencent__WeKnora.md) ⭐23121 · _stable_ · [github,github-trending] — Enterprise RAG/knowledge-wiki platform - full product, not a lightweight reusable asset
+- [ag-ui-protocol/ag-ui](research/ag-ui-protocol__ag-ui.md) ⭐21326 · _stable_ · [github-trending] — Agent-to-frontend event protocol
 - [jundot/omlx](research/jundot__omlx.md) ⭐20512 · _trending_ · [github-trending] — macOS menu-bar local LLM inference server (MLX, Apple Silicon)
 - [allenai/olmocr](research/allenai__olmocr.md) ⭐18849 · _stable_ · [github-trending] — GPU-based toolkit converting PDFs/images into clean Markdown for LLM training data
 - [Zackriya-Solutions/meetily](research/Zackriya-Solutions__meetily.md) ⭐18659 · _trending_ · [github-trending] — Privacy-first local AI meeting transcription/summarization assistant
 - [google/skills](research/google__skills.md) ⭐17536 · _stable_ · [github-trending] — Google's official Agent Skills collection, entirely Google Cloud/Agent-Platform specific
 - [earthtojake/text-to-cad](research/earthtojake__text-to-cad.md) ⭐15729 · _trending_ · [github-trending] — CAD/CAE/CAM domain skill library (mechanical/robotics design) - off software-agent-tooling mission
-- [meta/astryx](research/meta__astryx.md) ⭐13501 · _emerging_ · [github-trending] — Meta's React 19/StyleX design system with agent-oriented CLI/docs
 - [millionco/react-doctor](research/millionco__react-doctor.md) ⭐13279 · _stable_ · [github] — Skill that catches bad React an agent writes; React-specific — transferable idea is the domain verify/feedback skill
 - [xbtlin/ai-berkshire](research/xbtlin__ai-berkshire.md) ⭐11003 · _trending_ · [github-trending] — Value-investing research Skill collection for Claude Code/Codex modeling Buffett/Munger methodology
 - [zubair-trabzada/geo-seo-claude](research/zubair-trabzada__geo-seo-claude.md) ⭐10347 · _trending_ · [github-trending] — GEO/SEO optimization Claude Code skill
@@ -203,6 +206,7 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [advaitpaliwal/feynman](research/advaitpaliwal__feynman.md) ⭐8928 · _trending_ · [github-trending] — Standalone open-source AI research-agent CLI/app
 - [tile-ai/tilelang](research/tile-ai__tilelang.md) ⭐8401 · _stable_ · [github-trending] — DSL for high-performance GPU/CPU/NPU kernels
 - [handsomestWei/patent-disclosure-skill](research/handsomestWei__patent-disclosure-skill.md) ⭐8344 · _trending_ · [github-trending] — Chinese-language patent-disclosure drafting skill
+- [tradermonty/claude-trading-skills](research/tradermonty__claude-trading-skills.md) ⭐7911 · _emerging_ · [github-trending] — Trading-workflow Claude skills
 - [TencentCloud/Octop](research/TencentCloud__Octop.md) ⭐6905 · _emerging_ · [github-trending] — Self-hosted multi-user, multi-agent assistant with chat-platform connectors and expert library
 - [ibelick/ui-skills](research/ibelick__ui-skills.md) ⭐5586 · _trending_ · [github-trending] — CLI-routed UI/design skill set for design engineers — output quality, not agent effectiveness/tokens
 - [AgriciDaniel/claude-seo](research/AgriciDaniel__claude-seo.md) ⭐5034 · _emerging_ · [github-trending] — Domain-specific SEO audit plugin (26 skills/19 agents); off-mission for token/agent effectiveness
@@ -233,19 +237,21 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [YuJunZhiXue/dsh-purge](research/YuJunZhiXue__dsh-purge.md) ⭐0 · _experimental_ · [github-trending] — Jailbreak prompts for DeepSeek Harness / other models
 - [brumar/chess-postmortem-skills](research/brumar__chess-postmortem-skills.md) ⭐0 · _experimental_ · [hackernews] · 76↑ — Claude Code skills producing narrated chess game post-mortems (Stockfish + whisper.cpp)
 
-## 🔥 trending (91)
-- [garrytan/gstack](research/garrytan__gstack.md) ⭐141769 · _trending_ · [github] — Opinionated role-based Claude Code skill pack (/office-hours, /review, /qa, /autoplan, /ship), Bun-based
+## 🔥 trending (93)
+- [garrytan/gstack](research/garrytan__gstack.md) ⭐142445 · _trending_ · [github] — Opinionated role-based slash-command suite (CEO/eng/QA/security/release)
 - [Graphify-Labs/graphify](research/Graphify-Labs__graphify.md) ⭐128870 · _trending_ · [github] — /graphify skill: tree-sitter AST (local, no LLM) + semantic extraction into a queryable code knowledge graph
 - [msitarzewski/agency-agents](research/msitarzewski__agency-agents.md) ⭐127937 · _trending_ · [github,github-trending] — Large collection of persona-driven Claude Code/Cursor/Codex subagent prompts, installable via app or script
 - [Leonxlnx/taste-skill](research/Leonxlnx__taste-skill.md) ⭐99194 · _trending_ · [github] — Anti-slop agent skills for premium frontends: art direction, reference images, browser checks
 - [paperclipai/paperclip](research/paperclipai__paperclip.md) ⭐97462 · _trending_ · [github-trending] — Node/React orchestrator that runs a 'company' of AI agents with org charts, budgets, goals
-- [Egonex-AI/Understand-Anything](research/Egonex-AI__Understand-Anything.md) ⭐92821 · _trending_ · [github] — Claude Code plugin building a multi-agent knowledge graph of a codebase with explorable dashboard
+- [Egonex-AI/Understand-Anything](research/Egonex-AI__Understand-Anything.md) ⭐93759 · _trending_ · [github] — Turn a codebase into an explorable knowledge graph
+- [cheaper-inference/OmniRoute](research/cheaper-inference__OmniRoute.md) ⭐89771 · _trending_ · [github] — Free multi-provider AI gateway with RTK+Caveman token compression
+- [career-ops-hq/career-ops](research/career-ops-hq__career-ops.md) ⭐84353 · _trending_ · [github] — AI job-search agent
 - [bytedance/deer-flow](research/bytedance__deer-flow.md) ⭐83744 · _trending_ · [github] — ByteDance long-horizon SuperAgent harness (research/code/create) v2
 - [ruvnet/ruflo](research/ruvnet__ruflo.md) ⭐76939 · _trending_ · [github,github-trending] — Agent meta-harness plugin for Claude Code/Codex: swarms, routing/policy mods, console
 - [koala73/worldmonitor](research/koala73__worldmonitor.md) ⭐75183 · _trending_ · [github,github-trending] — real-time geopolitical/news intelligence dashboard
+- [mvanhorn/last30days-skill](research/mvanhorn__last30days-skill.md) ⭐73210 · _trending_ · [github-trending] — Research skill synthesizing Reddit/X/YouTube/HN/web into a grounded summary
 - [rtk-ai/rtk](research/rtk-ai__rtk.md) ⭐72028 · _trending_ · [github] — Rust CLI proxy that filters/compresses common dev-command output (ls, cat, grep, git, test runners) before it reaches LLM context — 60-90% token reduction, single binary, <10ms overhead
 - [code-yeongyu/oh-my-openagent](research/code-yeongyu__oh-my-openagent.md) ⭐70350 · _trending_ · [github] — OmO: multi-model orchestration harness w/ memory system and workflow DAGs
-- [mvanhorn/last30days-skill](research/mvanhorn__last30days-skill.md) ⭐66326 · _trending_ · [github] — Skill that researches a topic across Reddit/X/YT/HN, scored by engagement
 - [tt-a1i/archify](research/tt-a1i__archify.md) ⭐61809 · _trending_ · [github-trending] — Diagram-generation skill (self-contained HTML/SVG); redundant with cathrynlavery/diagram-design, heavily sponsor-marketed
 - [colbymchenry/codegraph](research/colbymchenry__codegraph.md) ⭐61096 · _trending_ · [github] — Pre-indexed semantic code-intelligence graph for Claude Code/Cursor/Codex/etc — surgical context, fewer tool calls, 100% local, auto-syncs on code changes
 - [jingyaogong/minimind](research/jingyaogong__minimind.md) ⭐59394 · _trending_ · [github-trending] — From-scratch tutorial for training a 64M-parameter LLM
@@ -287,6 +293,8 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [Zackriya-Solutions/meetily](research/Zackriya-Solutions__meetily.md) ⭐18659 · _trending_ · [github-trending] — Privacy-first local AI meeting transcription/summarization assistant
 - [ogulcancelik/herdr](research/ogulcancelik__herdr.md) ⭐16020 · _trending_ · [github-trending] — Terminal agent-multiplexer (tmux-like) for running/monitoring multiple coding-agent sessions, with a socket API for agents
 - [earthtojake/text-to-cad](research/earthtojake__text-to-cad.md) ⭐15729 · _trending_ · [github-trending] — CAD/CAE/CAM domain skill library (mechanical/robotics design) - off software-agent-tooling mission
+- [backnotprop/plannotator](research/backnotprop__plannotator.md) ⭐14609 · _trending_ · [github-trending] — Annotate plans/diffs/PRs and send structured feedback to the agent
+- [google-labs-code/stitch-skills](research/google-labs-code__stitch-skills.md) ⭐12146 · _trending_ · [github-trending] — Official agent skills for the Stitch MCP (design→code), Agent Skills standard
 - [xbtlin/ai-berkshire](research/xbtlin__ai-berkshire.md) ⭐11003 · _trending_ · [github-trending] — Value-investing research Skill collection for Claude Code/Codex modeling Buffett/Munger methodology
 - [zubair-trabzada/geo-seo-claude](research/zubair-trabzada__geo-seo-claude.md) ⭐10347 · _trending_ · [github-trending] — GEO/SEO optimization Claude Code skill
 - [TencentCloud/CubeSandbox](research/TencentCloud__CubeSandbox.md) ⭐9926 · _trending_ · [github-trending] — Instant, concurrent, secure sandbox service for AI agent code execution
@@ -295,7 +303,6 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [advaitpaliwal/feynman](research/advaitpaliwal__feynman.md) ⭐8928 · _trending_ · [github-trending] — Standalone open-source AI research-agent CLI/app
 - [handsomestWei/patent-disclosure-skill](research/handsomestWei__patent-disclosure-skill.md) ⭐8344 · _trending_ · [github-trending] — Chinese-language patent-disclosure drafting skill
 - [htdt/godogen](research/htdt__godogen.md) ⭐6748 · _trending_ · [hackernews] · 337↑ — Publish-time-rendered Claude Code/Codex skill kit for autonomous Godot/Bevy/Babylon.js game building
-- [GoogleChrome/modern-web-guidance-src](research/GoogleChrome__modern-web-guidance-src.md) ⭐5692 · _trending_ · [github-trending] — Chrome/Edge/Firefox/MDN-stewarded skill+CLI (search/retrieve/legacy-scan) feeding modern web-platform guidance to agents
 - [MinishLab/semble](research/MinishLab__semble.md) ⭐5658 · _trending_ · [github] — Fast/accurate code search library for agents — ~98% fewer tokens than grep+read, CPU-only, MCP server/CLI/subagent, 200x faster indexing than a code-specialized transformer
 - [ibelick/ui-skills](research/ibelick__ui-skills.md) ⭐5586 · _trending_ · [github-trending] — CLI-routed UI/design skill set for design engineers — output quality, not agent effectiveness/tokens
 - [google/elephant-goldfish-model](research/google__elephant-goldfish-model.md) ⭐5060 · _trending_ · [github-trending] — Claude Code plugin: "Elephant" drafts specs with context, context-free "Goldfish" reviewers critique them
@@ -305,7 +312,6 @@ _Maturity: **stable** · **trending** · **emerging** · **experimental**. Sourc
 - [vercel-labs/agent-browser](research/vercel-labs__agent-browser.md) ⭐4217 · _trending_ · [github-trending] — Native Rust browser-automation CLI; accessibility-tree snapshots with @eN refs, acted on one shell command at a time
 - [magnitudedev/magnitude](research/magnitudedev__magnitude.md) ⭐3955 · _trending_ · [github-trending] — Local-inference server auto-profiling hardware to run local models as an agent backend
 - [KnockOutEZ/wigolo](research/KnockOutEZ__wigolo.md) ⭐3690 · _trending_ · [github,github-trending] — keyless local-first MCP web search/fetch/crawl/research server for agents
-- [backnotprop/plannotator](research/backnotprop__plannotator.md) ⭐1719 · _trending_ · [github-trending] — Browser review surface for agent plans/diffs with plugin hooks for Claude Code; comments go back to the agent
 - [cbrock84/headcount](research/cbrock84__headcount.md) ⭐1642 · _trending_ · [github] — Company-shaped agent org (16 departments, 172 skills, each citing regulators/standards) for Claude Code/ChatGPT — notable citation-backed-skill pattern, but a vertical business-ops product, not a generic asset
 - [jakubkrehel/skills](research/jakubkrehel__skills.md) ⭐1607 · _trending_ · [github-trending] — UI/typography/colors/a11y skill collection incl. interface-review of diffs; overlaps frontend-design skill
 - [kenryu42/claude-code-safety-net](research/kenryu42__claude-code-safety-net.md) ⭐1452 · _trending_ · [hackernews] · 61↑ — PreToolUse hook that semantically parses and blocks destructive git/filesystem commands (rm -rf, git checkout --, etc.) before Claude Code/Codex/Pi/other agents run them

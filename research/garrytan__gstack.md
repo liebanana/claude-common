@@ -1,7 +1,7 @@
-# garrytan/gstack  ·  ⭐141769  ·  watch  ·  trending
-https://github.com/garrytan/gstack · triaged 2026-11-16 · seen on github
+# garrytan/gstack  ·  ⭐142445  ·  watch  ·  trending
+https://github.com/garrytan/gstack · pushed 2026-11-23 · triaged 2026-11-23 · seen on github
 
-**What it is:** Opinionated role-based Claude Code skill pack (/office-hours, /review, /qa, /autoplan, /ship), Bun-based
-**Reusable for us:** Overlaps our directive+superpowers; mine individual skills (/qa, /review) for ideas, don't install wholesale
-**Token / effectiveness angle:** Large skill set can bloat context; adopt selectively
-**How to adopt:** Watch; read skill sources for techniques
+**What it is:** 23 Markdown slash commands emulating an engineering team for Claude Code.
+**Reusable for us:** Borrow ideas for review/QA/ship commands; wholesale adoption would clash with our §5 workflow and thrift rules.
+**Token / effectiveness angle:** Persona-heavy flows tend to be token-expensive.
+**How to adopt:** Watch; skim individual commands for ideas.

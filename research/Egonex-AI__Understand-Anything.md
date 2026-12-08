@@ -1,7 +1,7 @@
-# Egonex-AI/Understand-Anything  ·  ⭐92821  ·  watch  ·  trending
-https://github.com/Egonex-AI/Understand-Anything · triaged 2026-11-16 · seen on github
+# Egonex-AI/Understand-Anything  ·  ⭐93759  ·  watch  ·  trending
+https://github.com/Egonex-AI/Understand-Anything · pushed 2026-11-23 · triaged 2026-11-23 · seen on github
 
-**What it is:** Claude Code plugin building a multi-agent knowledge graph of a codebase with explorable dashboard
-**Reusable for us:** Possible cheaper repo-orientation via a precomputed graph
-**Token / effectiveness angle:** Multi-agent build pass is costly up front; payoff only on large repos
-**How to adopt:** Watch; trial on a big repo and measure token delta
+**What it is:** Plugin building interactive knowledge graphs of code/docs for Q&A; multi-agent compatible.
+**Reusable for us:** Could reduce exploration reads on large repos; unproven. README also promotes a commercial product.
+**Token / effectiveness angle:** Graph lookup may replace broad file reads.
+**How to adopt:** Watch; trial on a large repo.

@@ -915,6 +915,31 @@
       "note": "research/langchain-ai__langchain.md"
     },
     {
+      "repo": "garrytan/gstack",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 142445,
+      "url": "https://github.com/garrytan/gstack",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "Opinionated role-based slash-command suite (CEO/eng/QA/security/release)",
+      "tags": [
+        "commands",
+        "workflow",
+        "skills"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 142445,
+        "repo_age_days": 256
+      },
+      "maturity": "trending",
+      "note": "research/garrytan__gstack.md"
+    },
+    {
       "repo": "firecrawl/firecrawl",
       "verdict": "watch",
       "stars": 142071,
@@ -934,31 +959,6 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/firecrawl__firecrawl.md"
-    },
-    {
-      "repo": "garrytan/gstack",
-      "verdict": "watch",
-      "status": "recommended",
-      "stars": 141769,
-      "url": "https://github.com/garrytan/gstack",
-      "pushed": "2026-11-16",
-      "triaged": "2026-11-16",
-      "intent": "Opinionated role-based Claude Code skill pack (/office-hours, /review, /qa, /autoplan, /ship), Bun-based",
-      "tags": [
-        "skills",
-        "workflow",
-        "roles"
-      ],
-      "source": "github",
-      "sources": [
-        "github"
-      ],
-      "signals": {
-        "stars": 141769,
-        "repo_age_days": 249
-      },
-      "maturity": "trending",
-      "note": "research/garrytan__gstack.md"
     },
     {
       "repo": "Graphify-Labs/graphify",
@@ -1202,13 +1202,12 @@
       "repo": "Egonex-AI/Understand-Anything",
       "verdict": "watch",
       "status": "recommended",
-      "stars": 92821,
+      "stars": 93759,
       "url": "https://github.com/Egonex-AI/Understand-Anything",
-      "pushed": "2026-11-15",
-      "triaged": "2026-11-16",
-      "intent": "Claude Code plugin building a multi-agent knowledge graph of a codebase with explorable dashboard",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "Turn a codebase into an explorable knowledge graph",
       "tags": [
-        "plugin",
         "code-graph",
         "onboarding"
       ],
@@ -1217,8 +1216,8 @@
         "github"
       ],
       "signals": {
-        "stars": 92821,
-        "repo_age_days": 246
+        "stars": 93759,
+        "repo_age_days": 253
       },
       "maturity": "trending",
       "note": "research/Egonex-AI__Understand-Anything.md"
@@ -1269,26 +1268,27 @@
     },
     {
       "repo": "cheaper-inference/OmniRoute",
-      "verdict": "skip",
+      "verdict": "watch",
       "status": "recommended",
-      "stars": 87979,
+      "stars": 89771,
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "pushed": "2026-11-16",
-      "triaged": "2026-11-16",
-      "intent": "MIT AI gateway routing across hundreds of providers/free tiers",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "Free multi-provider AI gateway with RTK+Caveman token compression",
       "tags": [
         "gateway",
-        "free-tier"
+        "routing",
+        "token-compression"
       ],
       "source": "github",
       "sources": [
         "github"
       ],
       "signals": {
-        "stars": 87979,
-        "repo_age_days": 276
+        "stars": 89771,
+        "repo_age_days": 283
       },
-      "maturity": "stable",
+      "maturity": "trending",
       "note": "research/cheaper-inference__OmniRoute.md"
     },
     {
@@ -1364,6 +1364,54 @@
       "note": "research/thedotmack__claude-mem.md"
     },
     {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 84827,
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "Plugin for free unlimited frontier models in dsh",
+      "tags": [
+        "gateway",
+        "free-models"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 84827,
+        "repo_age_days": 59
+      },
+      "maturity": "experimental",
+      "note": "research/Ebony-Vinyl__dsh-our-free-model.md"
+    },
+    {
+      "repo": "career-ops-hq/career-ops",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 84353,
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "AI job-search agent",
+      "tags": [
+        "agent",
+        "jobs"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 84353,
+        "repo_age_days": 232
+      },
+      "maturity": "trending",
+      "note": "research/career-ops-hq__career-ops.md"
+    },
+    {
       "repo": "bytedance/deer-flow",
       "verdict": "watch",
       "status": "recommended",
@@ -1389,37 +1437,14 @@
       "note": "research/bytedance__deer-flow.md"
     },
     {
-      "repo": "career-ops-hq/career-ops",
-      "verdict": "skip",
-      "status": "recommended",
-      "stars": 82987,
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "pushed": "2026-11-16",
-      "triaged": "2026-11-16",
-      "intent": "AI job-search/scoring agent",
-      "tags": [
-        "job-search"
-      ],
-      "source": "github",
-      "sources": [
-        "github"
-      ],
-      "signals": {
-        "stars": 82987,
-        "repo_age_days": 225
-      },
-      "maturity": "stable",
-      "note": "research/career-ops-hq__career-ops.md"
-    },
-    {
       "repo": "microsoft/ai-agents-for-beginners",
       "verdict": "skip",
       "status": "recommended",
-      "stars": 79814,
+      "stars": 80831,
       "url": "https://github.com/microsoft/ai-agents-for-beginners",
-      "pushed": "2026-11-07",
-      "triaged": "2026-11-16",
-      "intent": "18-lesson beginner course on building agents",
+      "pushed": "2026-11-17",
+      "triaged": "2026-11-23",
+      "intent": "Beginner AI-agents course",
       "tags": [
         "course"
       ],
@@ -1428,8 +1453,8 @@
         "github"
       ],
       "signals": {
-        "stars": 79814,
-        "repo_age_days": 718
+        "stars": 80831,
+        "repo_age_days": 725
       },
       "maturity": "stable",
       "note": "research/microsoft__ai-agents-for-beginners.md"
@@ -1454,30 +1479,6 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/JuliusBrussee__caveman.md"
-    },
-    {
-      "repo": "Ebony-Vinyl/dsh-our-free-model",
-      "verdict": "skip",
-      "status": "recommended",
-      "stars": 77051,
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "pushed": "2026-11-16",
-      "triaged": "2026-11-16",
-      "intent": "Unofficial plugin giving unlimited free access to frontier models via a local relay",
-      "tags": [
-        "free-models",
-        "proxy"
-      ],
-      "source": "github",
-      "sources": [
-        "github"
-      ],
-      "signals": {
-        "stars": 77051,
-        "repo_age_days": 52
-      },
-      "maturity": "experimental",
-      "note": "research/Ebony-Vinyl__dsh-our-free-model.md"
     },
     {
       "repo": "ruvnet/ruflo",
@@ -1576,16 +1577,15 @@
     },
     {
       "repo": "thedaviddias/Front-End-Checklist",
-      "verdict": "watch",
+      "verdict": "skip",
       "status": "recommended",
-      "stars": 74748,
+      "stars": 74803,
       "url": "https://github.com/thedaviddias/Front-End-Checklist",
       "pushed": "2026-10-31",
-      "triaged": "2026-11-16",
-      "intent": "386-rule front-end quality checklist with hosted MCP server (11 tools) for agent audits",
+      "triaged": "2026-11-23",
+      "intent": "Front-end quality checklist with MCP",
       "tags": [
         "frontend",
-        "mcp",
         "checklist"
       ],
       "source": "github",
@@ -1593,11 +1593,35 @@
         "github"
       ],
       "signals": {
-        "stars": 74748,
-        "repo_age_days": 3318
+        "stars": 74803,
+        "repo_age_days": 3325
       },
       "maturity": "stable",
       "note": "research/thedaviddias__Front-End-Checklist.md"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 73210,
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "Research skill synthesizing Reddit/X/YouTube/HN/web into a grounded summary",
+      "tags": [
+        "skills",
+        "research"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 4731,
+        "stars": 73210
+      },
+      "maturity": "trending",
+      "note": "research/mvanhorn__last30days-skill.md"
     },
     {
       "repo": "rtk-ai/rtk",
@@ -1784,30 +1808,6 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/addyosmani__agent-skills.md"
-    },
-    {
-      "repo": "mvanhorn/last30days-skill",
-      "verdict": "watch",
-      "status": "recommended",
-      "stars": 66326,
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "pushed": "2026-11-01",
-      "triaged": "2026-11-02",
-      "intent": "Skill that researches a topic across Reddit/X/YT/HN, scored by engagement",
-      "tags": [
-        "skill",
-        "research"
-      ],
-      "source": "github",
-      "sources": [
-        "github"
-      ],
-      "signals": {
-        "stars": 66326,
-        "repo_age_days": 282
-      },
-      "maturity": "trending",
-      "note": "research/mvanhorn__last30days-skill.md"
     },
     {
       "repo": "ai-job-search-dev/ai-job-search",
@@ -2748,6 +2748,30 @@
       "note": "research/volcengine__OpenViking.md"
     },
     {
+      "repo": "meta/astryx",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 32445,
+      "url": "https://github.com/meta/astryx",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "React design system, agent-ready",
+      "tags": [
+        "design-system",
+        "react"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 3626,
+        "stars": 32445
+      },
+      "maturity": "emerging",
+      "note": "research/meta__astryx.md"
+    },
+    {
       "repo": "heygen-com/hyperframes",
       "verdict": "skip",
       "stars": 32343,
@@ -2794,6 +2818,30 @@
       },
       "maturity": "stable",
       "note": "research/davila7__claude-code-templates.md"
+    },
+    {
+      "repo": "dream-num/univer",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 31400,
+      "url": "https://github.com/dream-num/univer",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "Office (Sheets/Docs) SDK",
+      "tags": [
+        "office",
+        "sdk"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 6436,
+        "stars": 31400
+      },
+      "maturity": "stable",
+      "note": "research/dream-num__univer.md"
     },
     {
       "repo": "oraios/serena",
@@ -3309,6 +3357,30 @@
       "note": "research/DeusData__codebase-memory-mcp.md"
     },
     {
+      "repo": "ag-ui-protocol/ag-ui",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 21326,
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "pushed": "2026-11-22",
+      "triaged": "2026-11-23",
+      "intent": "Agent-to-frontend event protocol",
+      "tags": [
+        "protocol",
+        "frontend"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 3620,
+        "stars": 21326
+      },
+      "maturity": "stable",
+      "note": "research/ag-ui-protocol__ag-ui.md"
+    },
+    {
       "repo": "jundot/omlx",
       "verdict": "skip",
       "status": "recommended",
@@ -3562,6 +3634,31 @@
       "note": "research/earthtojake__text-to-cad.md"
     },
     {
+      "repo": "backnotprop/plannotator",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 14609,
+      "url": "https://github.com/backnotprop/plannotator",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "Annotate plans/diffs/PRs and send structured feedback to the agent",
+      "tags": [
+        "review",
+        "plan",
+        "hitl"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 2815,
+        "stars": 14609
+      },
+      "maturity": "trending",
+      "note": "research/backnotprop__plannotator.md"
+    },
+    {
       "repo": "yusufkaraaslan/Skill_Seekers",
       "verdict": "adopt",
       "status": "recommended",
@@ -3588,29 +3685,6 @@
       "note": "research/yusufkaraaslan__Skill_Seekers.md"
     },
     {
-      "repo": "meta/astryx",
-      "verdict": "skip",
-      "status": "recommended",
-      "stars": 13501,
-      "url": "https://github.com/meta/astryx",
-      "pushed": "2026-11-16",
-      "triaged": "2026-11-16",
-      "intent": "Meta's React 19/StyleX design system with agent-oriented CLI/docs",
-      "tags": [
-        "design-system",
-        "react"
-      ],
-      "source": "github-trending",
-      "sources": [
-        "github-trending"
-      ],
-      "signals": {
-        "stars_period": 13501
-      },
-      "maturity": "emerging",
-      "note": "research/meta__astryx.md"
-    },
-    {
       "repo": "millionco/react-doctor",
       "verdict": "skip",
       "stars": 13279,
@@ -3630,6 +3704,32 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/millionco__react-doctor.md"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "verdict": "adopt",
+      "status": "recommended",
+      "stars": 12146,
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "pushed": "2026-11-20",
+      "triaged": "2026-11-23",
+      "intent": "Official agent skills for the Stitch MCP (design→code), Agent Skills standard",
+      "tags": [
+        "skills",
+        "stitch",
+        "ui",
+        "mcp"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 2683,
+        "stars": 12146
+      },
+      "maturity": "trending",
+      "note": "research/google-labs-code__stitch-skills.md"
     },
     {
       "repo": "ConardLi/garden-skills",
@@ -3708,6 +3808,31 @@
       },
       "maturity": "emerging",
       "note": "research/cloudflare__cloudflare-os.md"
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 10433,
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "Skills steering coding agents to modern web-platform patterns",
+      "tags": [
+        "skills",
+        "frontend",
+        "web"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 3575,
+        "stars": 10433
+      },
+      "maturity": "emerging",
+      "note": "research/GoogleChrome__modern-web-guidance-src.md"
     },
     {
       "repo": "zubair-trabzada/geo-seo-claude",
@@ -3990,6 +4115,30 @@
       "note": "research/wonderwhy-er__DesktopCommanderMCP.md"
     },
     {
+      "repo": "tradermonty/claude-trading-skills",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 7911,
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "pushed": "2026-11-23",
+      "triaged": "2026-11-23",
+      "intent": "Trading-workflow Claude skills",
+      "tags": [
+        "skills",
+        "finance"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 2616,
+        "stars": 7911
+      },
+      "maturity": "emerging",
+      "note": "research/tradermonty__claude-trading-skills.md"
+    },
+    {
       "repo": "max-sixty/worktrunk",
       "verdict": "watch",
       "status": "recommended",
@@ -4170,30 +4319,6 @@
       },
       "maturity": "stable",
       "note": "research/Tencent__AI-Infra-Guard.md"
-    },
-    {
-      "repo": "GoogleChrome/modern-web-guidance-src",
-      "verdict": "adopt",
-      "status": "recommended",
-      "stars": 5692,
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "pushed": "2026-11-16",
-      "triaged": "2026-11-16",
-      "intent": "Chrome/Edge/Firefox/MDN-stewarded skill+CLI (search/retrieve/legacy-scan) feeding modern web-platform guidance to agents",
-      "tags": [
-        "skills",
-        "frontend",
-        "web-platform"
-      ],
-      "source": "github-trending",
-      "sources": [
-        "github-trending"
-      ],
-      "signals": {
-        "stars_period": 5692
-      },
-      "maturity": "trending",
-      "note": "research/GoogleChrome__modern-web-guidance-src.md"
     },
     {
       "repo": "MinishLab/semble",
@@ -4811,30 +4936,6 @@
       },
       "maturity": "emerging",
       "note": "research/LLMQuant__quant-mind.md"
-    },
-    {
-      "repo": "backnotprop/plannotator",
-      "verdict": "watch",
-      "status": "recommended",
-      "stars": 1719,
-      "url": "https://github.com/backnotprop/plannotator",
-      "pushed": "2026-11-16",
-      "triaged": "2026-11-16",
-      "intent": "Browser review surface for agent plans/diffs with plugin hooks for Claude Code; comments go back to the agent",
-      "tags": [
-        "review",
-        "plan",
-        "hooks"
-      ],
-      "source": "github-trending",
-      "sources": [
-        "github-trending"
-      ],
-      "signals": {
-        "stars_period": 1719
-      },
-      "maturity": "trending",
-      "note": "research/backnotprop__plannotator.md"
     },
     {
       "repo": "NeoLabHQ/context-engineering-kit",
