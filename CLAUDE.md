@@ -178,6 +178,15 @@ carries the marker, sibling files are plain copies); a jq-merged `.claude/settin
 touched; a local file already sitting at a managed path makes the sync refuse rather than overwrite.
 Spec: `docs/superpowers/specs/2026-09-14-consumer-sync-design.md`. Tests: `tests/`.
 
+## Inbound PRs (maintainers)
+
+Other projects send PRs here (`/contribute-to-common`, weekly `discover/*`). A SessionStart hook
+(`.claude/hooks/inbound-prs.sh`, local to this repo, never synced) prints each open PR with mergeability, CI
+and a safety verdict from `scripts/pr-safety-scan.py`; `scripts/inbound-prs.sh` refreshes it on demand. The
+`review-inbound-prs` skill (`.claude/skills/`) runs the gates (scan, generality, tests, fit) and merges only
+what passes. Project-specific terms for the scan live in `private_terms` of the gitignored
+`sync/consumers.local.json`, so the list that protects the repo never lands in it.
+
 ## Growing the catalog (do this — it's the point)
 
 When you build or discover something reusable:

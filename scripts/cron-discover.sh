@@ -39,6 +39,8 @@ echo "[cron-discover] $n new candidate(s); invoking triage."
 # auto-denied in headless mode, so a bad candidate README can't make this run arbitrary
 # commands. git push stays out of the session — the wrapper does it below.
 CRON_TIMEOUT="${CRON_TIMEOUT_SEC:-900}"
+# The inbound-PR SessionStart hook lists open PRs; untrusted PR text must not steer the headless triage.
+export CLAUDE_COMMON_INBOUND_HOOK=0
 timeout --signal=TERM --kill-after=30 "$CRON_TIMEOUT" \
   claude -p "/triage-discoveries" --model "${TRIAGE_MODEL:-sonnet}" || {
     echo "[cron-discover] triage step failed/timed out (exit $?)."

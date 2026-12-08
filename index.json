@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-17",
+  "generated": "2026-12-08",
   "note": "Machine index. Query with jq, e.g.: jq -r '.assets[]|select(.tags|index(\"tokens\"))|.path' index.json ; jq -r '.research[]|select(.maturity==\"trending\")|.repo' index.json ; jq -r '.research[]|select((.sources|length)>1)|.repo' index.json",
   "assets": [
     {
@@ -36,6 +36,20 @@
       "tags": [
         "discovery",
         "multi-source"
+      ]
+    },
+    {
+      "id": "inbound-prs",
+      "kind": "script",
+      "path": "scripts/inbound-prs.sh",
+      "group": "Contribute back",
+      "intent": "List open PRs to claude-common with mergeability, CI and a safety-scan verdict (feeds the inbound-PR SessionStart hook)",
+      "status": "ready",
+      "tags": [
+        "review",
+        "pr",
+        "maintenance",
+        "security"
       ]
     },
     {
@@ -103,6 +117,20 @@
       "tags": [
         "index",
         "maintenance"
+      ]
+    },
+    {
+      "id": "pr-safety-scan",
+      "kind": "script",
+      "path": "scripts/pr-safety-scan.py",
+      "group": "Contribute back",
+      "intent": "Scan the added lines of a PR diff for secrets, host paths, PII and project-specific terms before merging into a public repo",
+      "status": "ready",
+      "tags": [
+        "security",
+        "review",
+        "pr",
+        "public-repo"
       ]
     },
     {

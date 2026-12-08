@@ -6,6 +6,11 @@ consumers pin to a tag via `scripts/sync-consumers.sh`.
 ## [Unreleased]
 
 ### Added
+- Inbound-PR review for maintainers: a SessionStart hook (claude-common only, `.claude/hooks/inbound-prs.sh`)
+  lists open PRs with mergeability, CI and a safety verdict; `scripts/pr-safety-scan.py` checks added lines for
+  secrets, host paths, e-mails, chat ids, webhook URLs and host-private terms (read from the gitignored
+  registry's `private_terms`, never committed); `scripts/inbound-prs.sh` caches the result; the local
+  `review-inbound-prs` skill merges only PRs that pass scan + tests + generality. Headless triage disables the hook.
 - `skills/defect-class-loop`: every user-reported bug or correction becomes, the same day, a fix + an
   applicability sweep + a named class in a registry + a guardrail where it was missed + an automated gate;
   retro mode turns a session's lessons into the cheapest guardrail that will fire. Ships `gate-check.py`

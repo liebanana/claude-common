@@ -17,6 +17,8 @@ Legend: 🟢 ready · 🟡 experimental · 🔬 from external research (see `res
 - 🟢 **Run the discovery loop unattended (discover → triage → rebuild index → open a PR)** → `scripts/cron-discover.sh` · _discovery, cron_
 
 ## Contribute back
+- 🟢 **List open PRs to claude-common with mergeability, CI and a safety-scan verdict (feeds the inbound-PR SessionStart hook)** → `scripts/inbound-prs.sh` · _review, pr, maintenance, security_
+- 🟢 **Scan the added lines of a PR diff for secrets, host paths, PII and project-specific terms before merging into a public repo** → `scripts/pr-safety-scan.py` · _security, review, pr, public-repo_
 - 🟢 **Scan the current session for a reusable, general learning and open a PR to claude-common** → `.claude/commands/contribute-to-common.md` · _contribution, pr, session_
 
 ## Save tokens / work efficiently
