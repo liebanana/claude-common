@@ -1,7 +1,7 @@
-# multica-ai/andrej-karpathy-skills  ·  ⭐224266  ·  adopt  ·  trending
-https://github.com/multica-ai/andrej-karpathy-skills · pushed 2026-04-20 · triaged 2026-10-26 · seen on github-trending
+# multica-ai/andrej-karpathy-skills  ·  ⭐4459  ·  adopt  ·  trending
+https://github.com/multica-ai/andrej-karpathy-skills · pushed 2026-11-02 · triaged 2026-11-02 · seen on github-trending
 
-**What it is:** Four-principle CLAUDE.md distilled from Karpathy's LLM-coding-pitfall observations.
-**Reusable for us:** Principles block we can compare against AGENT-DIRECTIVE (simplicity / surgical-change rules).
-**Token / effectiveness angle:** Less overengineering and orthogonal edits = fewer wasted output tokens and rework.
-**How to adopt:** Diff its 4 principles against AGENT-DIRECTIVE.md; fold any missing ones into §4/§5 via a PR.
+**What it is:** Single CLAUDE.md of 4 principles countering LLM coding pitfalls (assumptions, overengineering, drive-by edits).
+**Reusable for us:** Compare its principles against AGENT-DIRECTIVE.md/ponytail agent; cherry-pick missing ones (surgical changes, surface assumptions)
+**Token / effectiveness angle:** see reuse note; README-based, untested
+**How to adopt:** Compare its principles against AGENT-DIRECTIVE.md/ponytail agent; cherry-pick missing ones (surgical changes, surface assumptions)

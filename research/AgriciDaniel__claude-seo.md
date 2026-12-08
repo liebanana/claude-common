@@ -1,7 +1,7 @@
-# AgriciDaniel/claude-seo  ·  ⭐21835  ·  skip  ·  emerging
-https://github.com/AgriciDaniel/claude-seo · pushed 2026-10-22 · triaged 2026-10-26 · seen on github-trending
+# AgriciDaniel/claude-seo  ·  ⭐5034  ·  skip  ·  emerging
+https://github.com/AgriciDaniel/claude-seo · pushed 2026-11-02 · triaged 2026-11-02 · seen on github-trending
 
-**What it is:** Claude Code plugin for SEO audits, schema, GEO.
-**Reusable for us:** none (domain-specific)
+**What it is:** Domain-specific SEO audit plugin (26 skills/19 agents); off-mission for token/agent effectiveness.
+**Reusable for us:** none
 **Token / effectiveness angle:** n/a
 **How to adopt:** skip
