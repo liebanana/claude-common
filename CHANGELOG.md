@@ -33,6 +33,12 @@ consumers pin to a tag via `scripts/sync-consumers.sh`.
   ratchet, serving checks from the entry point, consistency through shared primitives.
 - New catalog groups: Verification & quality gates · Parallel agents & shared hosts · Working with humans.
 - Tests: `tests/defect-class-gate-test.sh`, `tests/artifact-smoke-test.sh` (browser cases SKIP without Playwright); both in CI.
+- `skills/orchestrate-agents`: coordinator playbook (request-to-publish cycle, delegate vs inline, model per task, CPU-bound agent cap, branch rules for agent prompts, `wip/*` backups, safe pause). Status experimental.
+- `skills/definition-gate`: gate before any builder (research indexed, no open technical decisions, user questions asked once, plan with done criterion) plus "investigating is not implementing".
+- `skills/request-ledger` + `scripts/request-ledger-check.py`: per-project REQUESTS ledger with literal quotes, closed only when the user can try it by default; dependency-free validator.
+- `scripts/integrate-branches.sh`: merge agent branches in a clean worktree, run a configurable verify command, push only if green, keep a red branch (env-configurable; tested in `tests/integrate-branches-test.sh`).
+- `scripts/md-union.py`: resolve append-only Markdown merge conflicts by keeping both sides.
+- `scripts/decisions-batch-check.py`: validate a document's questions block (one recommended first, 2-4 options, optional required sources) and emit ArtifactData batch files for the decisions page (tested in `tests/ledger-and-decisions-test.sh`).
 
 ### Changed
 - Directive §5 "Closing the loop": a user correction is fixed the same day with a named class and an
