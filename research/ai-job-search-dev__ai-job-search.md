@@ -1,7 +1,7 @@
-# ai-job-search-dev/ai-job-search  ·  ⭐66129  ·  skip  ·  emerging
-https://github.com/ai-job-search-dev/ai-job-search · pushed 2026-10-26 · triaged 2026-10-26 · seen on github
+# ai-job-search-dev/ai-job-search  ·  ⭐74905  ·  skip  ·  emerging
+https://github.com/ai-job-search-dev/ai-job-search · pushed 2026-12-07 · triaged 2026-12-07 · seen on github
 
-**What it is:** Fork-and-fill job search workflow.
-**Reusable for us:** none
+**What it is:** Job application framework built on Claude Code.
+**Reusable for us:** none generalizable
 **Token / effectiveness angle:** n/a
-**How to adopt:** skip
+**How to adopt:** skip; domain app

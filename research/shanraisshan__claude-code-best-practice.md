@@ -1,7 +1,7 @@
-# shanraisshan/claude-code-best-practice  ·  ⭐68463  ·  watch  ·  stable
-https://github.com/shanraisshan/claude-code-best-practice · pushed 2026-11-02 · triaged 2026-11-02 · seen on github
+# shanraisshan/claude-code-best-practice  ·  ⭐69723  ·  adopt  ·  stable
+https://github.com/shanraisshan/claude-code-best-practice · pushed 2026-12-07 · triaged 2026-12-07 · seen on github
 
-**What it is:** Reference repo of Claude Code feature best-practices (subagents, commands, skills, hooks, MCP) with worked examples.
-**Reusable for us:** Mine best-practice/*.md for gaps in docs/token-thrift.md
-**Token / effectiveness angle:** see reuse note; README-based, untested
-**How to adopt:** Mine best-practice/*.md for gaps in docs/token-thrift.md
+**What it is:** Curated Claude Code best practices: agents, commands, skills, orchestration workflows.
+**Reusable for us:** Reference material to cross-check docs/token-thrift.md and our directive
+**Token / effectiveness angle:** Mined tips reduce rediscovery
+**How to adopt:** Skim best-practice/ and orchestration-workflow/ for gaps vs token-thrift.md; contribute deltas

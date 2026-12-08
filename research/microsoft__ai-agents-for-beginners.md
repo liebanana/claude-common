@@ -1,7 +1,7 @@
-# microsoft/ai-agents-for-beginners  ·  ⭐80831  ·  skip  ·  stable
-https://github.com/microsoft/ai-agents-for-beginners · pushed 2026-11-17 · triaged 2026-11-23 · seen on github
+# microsoft/ai-agents-for-beginners  ·  ⭐82316  ·  skip  ·  stable
+https://github.com/microsoft/ai-agents-for-beginners · pushed 2026-12-07 · triaged 2026-12-07 · seen on github
 
-**What it is:** 18-lesson tutorial series.
-**Reusable for us:** none
+**What it is:** 18-lesson beginner agent course.
+**Reusable for us:** none — educational, not tooling
 **Token / effectiveness angle:** n/a
 **How to adopt:** skip

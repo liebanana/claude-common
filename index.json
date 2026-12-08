@@ -892,6 +892,30 @@
       "note": "research/avelino__awesome-go.md"
     },
     {
+      "repo": "Significant-Gravitas/AutoGPT",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 188330,
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "AutoGPT hosted AI-expert platform",
+      "tags": [
+        "agents"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 188330,
+        "pushed": "2026-12-07",
+        "repo_age_days": 1362
+      },
+      "maturity": "stable",
+      "note": "research/Significant-Gravitas__AutoGPT.md"
+    },
+    {
       "repo": "langchain-ai/langchain",
       "verdict": "skip",
       "status": "recommended",
@@ -918,23 +942,25 @@
       "repo": "garrytan/gstack",
       "verdict": "watch",
       "status": "recommended",
-      "stars": 142445,
+      "stars": 142792,
       "url": "https://github.com/garrytan/gstack",
-      "pushed": "2026-11-23",
-      "triaged": "2026-11-23",
-      "intent": "Opinionated role-based slash-command suite (CEO/eng/QA/security/release)",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "Slash-command 'engineering team' for Claude Code: /review, QA, destructive-command guard, ship",
       "tags": [
-        "commands",
-        "workflow",
-        "skills"
+        "skills",
+        "review",
+        "hooks",
+        "guard"
       ],
       "source": "github",
       "sources": [
         "github"
       ],
       "signals": {
-        "stars": 142445,
-        "repo_age_days": 256
+        "stars": 142792,
+        "pushed": "2026-12-07",
+        "repo_age_days": 270
       },
       "maturity": "trending",
       "note": "research/garrytan__gstack.md"
@@ -1202,25 +1228,76 @@
       "repo": "Egonex-AI/Understand-Anything",
       "verdict": "watch",
       "status": "recommended",
-      "stars": 93759,
+      "stars": 95756,
       "url": "https://github.com/Egonex-AI/Understand-Anything",
-      "pushed": "2026-11-23",
-      "triaged": "2026-11-23",
-      "intent": "Turn a codebase into an explorable knowledge graph",
+      "pushed": "2026-11-25",
+      "triaged": "2026-12-07",
+      "intent": "Turn a codebase/docs into an interactive knowledge graph for Q&A",
       "tags": [
         "code-graph",
-        "onboarding"
+        "context"
       ],
       "source": "github",
       "sources": [
         "github"
       ],
       "signals": {
-        "stars": 93759,
-        "repo_age_days": 253
+        "stars": 95756,
+        "pushed": "2026-11-25",
+        "repo_age_days": 267
       },
       "maturity": "trending",
       "note": "research/Egonex-AI__Understand-Anything.md"
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 95581,
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "Plugin giving 'free unlimited' frontier models with no login/API key",
+      "tags": [
+        "free-models"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 95581,
+        "pushed": "2026-12-07",
+        "repo_age_days": 73
+      },
+      "maturity": "experimental",
+      "note": "research/Ebony-Vinyl__dsh-our-free-model.md"
+    },
+    {
+      "repo": "cheaper-inference/OmniRoute",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 92751,
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "OpenAI-compatible gateway routing across free/paid provider tiers with quota tracking and prompt compression",
+      "tags": [
+        "gateway",
+        "routing",
+        "cost"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 92751,
+        "pushed": "2026-12-07",
+        "repo_age_days": 297
+      },
+      "maturity": "emerging",
+      "note": "research/cheaper-inference__OmniRoute.md"
     },
     {
       "repo": "infiniflow/ragflow",
@@ -1265,31 +1342,6 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/punkpeye__awesome-mcp-servers.md"
-    },
-    {
-      "repo": "cheaper-inference/OmniRoute",
-      "verdict": "watch",
-      "status": "recommended",
-      "stars": 89771,
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "pushed": "2026-11-23",
-      "triaged": "2026-11-23",
-      "intent": "Free multi-provider AI gateway with RTK+Caveman token compression",
-      "tags": [
-        "gateway",
-        "routing",
-        "token-compression"
-      ],
-      "source": "github",
-      "sources": [
-        "github"
-      ],
-      "signals": {
-        "stars": 89771,
-        "repo_age_days": 283
-      },
-      "maturity": "trending",
-      "note": "research/cheaper-inference__OmniRoute.md"
     },
     {
       "repo": "D4Vinci/Scrapling",
@@ -1364,30 +1416,6 @@
       "note": "research/thedotmack__claude-mem.md"
     },
     {
-      "repo": "Ebony-Vinyl/dsh-our-free-model",
-      "verdict": "skip",
-      "status": "recommended",
-      "stars": 84827,
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "pushed": "2026-11-23",
-      "triaged": "2026-11-23",
-      "intent": "Plugin for free unlimited frontier models in dsh",
-      "tags": [
-        "gateway",
-        "free-models"
-      ],
-      "source": "github",
-      "sources": [
-        "github"
-      ],
-      "signals": {
-        "stars": 84827,
-        "repo_age_days": 59
-      },
-      "maturity": "experimental",
-      "note": "research/Ebony-Vinyl__dsh-our-free-model.md"
-    },
-    {
       "repo": "career-ops-hq/career-ops",
       "verdict": "skip",
       "status": "recommended",
@@ -1440,11 +1468,11 @@
       "repo": "microsoft/ai-agents-for-beginners",
       "verdict": "skip",
       "status": "recommended",
-      "stars": 80831,
+      "stars": 82316,
       "url": "https://github.com/microsoft/ai-agents-for-beginners",
-      "pushed": "2026-11-17",
-      "triaged": "2026-11-23",
-      "intent": "Beginner AI-agents course",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "18-lesson beginner agent course",
       "tags": [
         "course"
       ],
@@ -1453,8 +1481,9 @@
         "github"
       ],
       "signals": {
-        "stars": 80831,
-        "repo_age_days": 725
+        "stars": 82316,
+        "pushed": "2026-12-07",
+        "repo_age_days": 739
       },
       "maturity": "stable",
       "note": "research/microsoft__ai-agents-for-beginners.md"
@@ -1555,6 +1584,57 @@
       "note": "research/koala73__worldmonitor.md"
     },
     {
+      "repo": "thedaviddias/Front-End-Checklist",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 74946,
+      "url": "https://github.com/thedaviddias/Front-End-Checklist",
+      "pushed": "2026-12-06",
+      "triaged": "2026-12-07",
+      "intent": "Front-end quality checklist with MCP server for agents",
+      "tags": [
+        "frontend",
+        "mcp",
+        "checklist"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 74946,
+        "pushed": "2026-12-06",
+        "repo_age_days": 3339
+      },
+      "maturity": "stable",
+      "note": "research/thedaviddias__Front-End-Checklist.md"
+    },
+    {
+      "repo": "ai-job-search-dev/ai-job-search",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 74905,
+      "url": "https://github.com/ai-job-search-dev/ai-job-search",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "Job application framework built on Claude Code",
+      "tags": [
+        "claude-code",
+        "app"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 74905,
+        "pushed": "2026-12-07",
+        "repo_age_days": 264
+      },
+      "maturity": "emerging",
+      "note": "research/ai-job-search-dev__ai-job-search.md"
+    },
+    {
       "repo": "safishamsi/graphify",
       "verdict": "watch",
       "stars": 74808,
@@ -1574,54 +1654,6 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/safishamsi__graphify.md"
-    },
-    {
-      "repo": "thedaviddias/Front-End-Checklist",
-      "verdict": "skip",
-      "status": "recommended",
-      "stars": 74803,
-      "url": "https://github.com/thedaviddias/Front-End-Checklist",
-      "pushed": "2026-10-31",
-      "triaged": "2026-11-23",
-      "intent": "Front-end quality checklist with MCP",
-      "tags": [
-        "frontend",
-        "checklist"
-      ],
-      "source": "github",
-      "sources": [
-        "github"
-      ],
-      "signals": {
-        "stars": 74803,
-        "repo_age_days": 3325
-      },
-      "maturity": "stable",
-      "note": "research/thedaviddias__Front-End-Checklist.md"
-    },
-    {
-      "repo": "mvanhorn/last30days-skill",
-      "verdict": "watch",
-      "status": "recommended",
-      "stars": 73210,
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "pushed": "2026-11-23",
-      "triaged": "2026-11-23",
-      "intent": "Research skill synthesizing Reddit/X/YouTube/HN/web into a grounded summary",
-      "tags": [
-        "skills",
-        "research"
-      ],
-      "source": "github-trending",
-      "sources": [
-        "github-trending"
-      ],
-      "signals": {
-        "stars_period": 4731,
-        "stars": 73210
-      },
-      "maturity": "trending",
-      "note": "research/mvanhorn__last30days-skill.md"
     },
     {
       "repo": "rtk-ai/rtk",
@@ -1699,6 +1731,32 @@
       "note": "research/code-yeongyu__oh-my-openagent.md"
     },
     {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "verdict": "adopt",
+      "status": "recommended",
+      "stars": 69723,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "Curated Claude Code best practices: agents, commands, skills, orchestration workflows",
+      "tags": [
+        "claude-code",
+        "best-practice",
+        "reference"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 69723,
+        "pushed": "2026-12-07",
+        "repo_age_days": 402
+      },
+      "maturity": "stable",
+      "note": "research/shanraisshan__claude-code-best-practice.md"
+    },
+    {
       "repo": "shareAI-lab/learn-claude-code",
       "verdict": "watch",
       "stars": 69240,
@@ -1738,31 +1796,6 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/DietrichGebert__ponytail.md"
-    },
-    {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "verdict": "watch",
-      "status": "recommended",
-      "stars": 68463,
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "pushed": "2026-11-02",
-      "triaged": "2026-11-02",
-      "intent": "Reference repo of Claude Code feature best-practices (subagents, commands, skills, hooks, MCP) with worked examples",
-      "tags": [
-        "best-practice",
-        "reference",
-        "claude-code"
-      ],
-      "source": "github",
-      "sources": [
-        "github"
-      ],
-      "signals": {
-        "stars": 68463,
-        "repo_age_days": 367
-      },
-      "maturity": "stable",
-      "note": "research/shanraisshan__claude-code-best-practice.md"
     },
     {
       "repo": "ComposioHQ/awesome-claude-skills",
@@ -1808,29 +1841,6 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/addyosmani__agent-skills.md"
-    },
-    {
-      "repo": "ai-job-search-dev/ai-job-search",
-      "verdict": "skip",
-      "status": "recommended",
-      "stars": 66129,
-      "url": "https://github.com/ai-job-search-dev/ai-job-search",
-      "pushed": "2026-10-26",
-      "triaged": "2026-10-26",
-      "intent": "Job-application framework on Claude Code - off-mission",
-      "tags": [
-        "jobs"
-      ],
-      "source": "github",
-      "sources": [
-        "github"
-      ],
-      "signals": {
-        "stars": 66129,
-        "repo_age_days": 222
-      },
-      "maturity": "emerging",
-      "note": "research/ai-job-search-dev__ai-job-search.md"
     },
     {
       "repo": "gsd-build/get-shit-done",
@@ -3704,32 +3714,6 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/millionco__react-doctor.md"
-    },
-    {
-      "repo": "google-labs-code/stitch-skills",
-      "verdict": "adopt",
-      "status": "recommended",
-      "stars": 12146,
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "pushed": "2026-11-20",
-      "triaged": "2026-11-23",
-      "intent": "Official agent skills for the Stitch MCP (design→code), Agent Skills standard",
-      "tags": [
-        "skills",
-        "stitch",
-        "ui",
-        "mcp"
-      ],
-      "source": "github-trending",
-      "sources": [
-        "github-trending"
-      ],
-      "signals": {
-        "stars_period": 2683,
-        "stars": 12146
-      },
-      "maturity": "trending",
-      "note": "research/google-labs-code__stitch-skills.md"
     },
     {
       "repo": "ConardLi/garden-skills",
@@ -6343,6 +6327,158 @@
       },
       "maturity": "emerging",
       "note": "research/lowenbjer__claude-terse.md"
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "Bug-bounty/red-team skill bundle (85 skills, Burp MCP)",
+      "tags": [
+        "security",
+        "skills"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 7983,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/elementalsouls__Claude-BugHunter.md"
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "verdict": "adopt",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "Curated DESIGN.md files from popular brand design systems",
+      "tags": [
+        "design-md",
+        "ui",
+        "stitch"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 5939,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/VoltAgent__awesome-design-md.md"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "Skill that researches a topic across Reddit/X/etc. for the last 30 days",
+      "tags": [
+        "skill",
+        "research"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 4233,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/mvanhorn__last30days-skill.md"
+    },
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "Local AI video clipping app with MCP server",
+      "tags": [
+        "video",
+        "mcp"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 4162,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/zhouxiaoka__autoclip.md"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "verdict": "adopt",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "Official Agent Skills for the Stitch MCP (design→code)",
+      "tags": [
+        "stitch",
+        "skills",
+        "design-md",
+        "mcp"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 2853,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/google-labs-code__stitch-skills.md"
+    },
+    {
+      "repo": "kunkundi/crossdesk",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/kunkundi/crossdesk",
+      "pushed": "2026-12-07",
+      "triaged": "2026-12-07",
+      "intent": "Cross-platform remote desktop",
+      "tags": [
+        "remote-desktop"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 2822,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/kunkundi__crossdesk.md"
     }
   ]
 }

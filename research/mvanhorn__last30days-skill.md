@@ -1,7 +1,7 @@
-# mvanhorn/last30days-skill  ·  ⭐73210  ·  watch  ·  trending
-https://github.com/mvanhorn/last30days-skill · pushed 2026-11-23 · triaged 2026-11-23 · seen on github-trending
+# mvanhorn/last30days-skill  ·  ⭐n/a  ·  watch  ·  trending
+https://github.com/mvanhorn/last30days-skill · pushed 2026-12-07 · triaged 2026-12-07 · seen on github-trending
 
-**What it is:** Agent skill that searches multiple social sources for a topic from the last 30 days and summarizes.
-**Reusable for us:** Overlaps our discovery engine; may need external API keys.
-**Token / effectiveness angle:** n/a; adds search cost.
-**How to adopt:** Watch.
+**What it is:** Skill that researches a topic across Reddit/X/etc. for the last 30 days.
+**Reusable for us:** Possible research skill; needs API keys/social sources
+**Token / effectiveness angle:** Single skill call vs. ad-hoc searches; unverified
+**How to adopt:** watch; trial before adopting
