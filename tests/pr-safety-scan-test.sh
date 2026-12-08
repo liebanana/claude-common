@@ -13,14 +13,14 @@ clean=$'diff --git a/a.md b/a.md\n+++ b/a.md\n@@ -0,0 +1,4 @@\n+**Token / effect
 out="$(printf '%s\n' "$clean" | scan)"; rc=$?
 [ "$rc" = 0 ] || _fail "clean diff should exit 0 (got $rc: $out)"
 
-dirty=$'diff --git a/b.md b/b.md\n+++ b/b.md\n@@ -10,0 +11,6 @@\n+see /home/alice/repos/x\n+mail bob@corp.io\n+chat_id: 1234567890\n+API_KEY=sk_live_abcdefghijklmnop\n+the Widgetco rollout and acme-secret-project\n+https://n8n.example.org/webhook/3f9a1c2d-aaaa'
+dirty=$'diff --git a/b.md b/b.md\n+++ b/b.md\n@@ -10,0 +11,6 @@\n+see /home/alice/repos/x\n+mail bob@corp.io\n+chat_id: 1234567890\n+API_KEY=zz_fake_value_0123456789\n+the Widgetco rollout and acme-secret-project\n+https://n8n.example.org/webhook/3f9a1c2d-aaaa'
 out="$(printf '%s\n' "$dirty" | scan)"; rc=$?
 [ "$rc" = 1 ] || _fail "dirty diff should exit 1 (got $rc)"
 for cls in host-path email chat-id secret private webhook; do
   grep -q ": $cls:" <<<"$out" || _fail "missing class $cls in: $out"
 done
 grep -q '^b.md:11: host-path' <<<"$out" || _fail "line numbers should follow the hunk header: $out"
-grep -q 'sk_live' <<<"$out" && _fail "secret value must never be printed"
+grep -q 'zz_fake' <<<"$out" && _fail "secret value must never be printed"
 
 gen=$'diff --git a/index.json b/index.json\n+++ b/index.json\n@@ -0,0 +1 @@\n+"/home/alice" Widgetco'
 printf '%s\n' "$gen" | scan >/dev/null || _fail "generated files must be skipped"

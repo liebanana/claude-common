@@ -31,7 +31,7 @@ Legend: 🟢 ready · 🟡 experimental · 🔬 from external research (see `res
 - 🟡 **Per-project request ledger (docs/REQUESTS.md) - every user request recorded with its literal quote the same turn, closed only when the user can try it by default; validator script keeps the format honest** → `skills/request-ledger/SKILL.md` · _skill, requests, ledger, communication, accountability_
 - 🟢 **Resolve git merge conflicts in append-only Markdown files by keeping both sides (ours first); refuses non-.md files and leftover markers** → `scripts/md-union.py` · _git, merge, markdown, conflicts_
 - 🟢 **Token-thrift & effectiveness playbook (model choice, scripts-over-reruns, context hygiene)** → `docs/token-thrift.md` · _tokens, practices_
-- 🟢 **Validate the questions block of a document (one recommended option first, 2-4 options, unique ids, optional required sources) and emit ArtifactData batch files for skills/decisions-page** → `scripts/decisions-batch-check.py` · _decisions, questions, validation, artifact, db_
+- 🟡 **Validate the questions block of a document (one recommended option first, 2-4 options, unique ids, optional required sources) and emit ArtifactData batch files for skills/decisions-page** → `scripts/decisions-batch-check.py` · _decisions, questions, validation, artifact, db_
 
 ## Verification & quality gates
 - 🟢 **Claim levels, non-vacuous gates and the review packet — what evidence a "fixed / tested / released" claim needs, why a green check over a skipped step is not green, and what a handoff for review must contain** → `docs/evidence-and-claim-levels.md` · _verification, qa, evidence, ci, review, handover_

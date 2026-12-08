@@ -140,7 +140,7 @@
       "path": "scripts/decisions-batch-check.py",
       "group": "Save tokens / work efficiently",
       "intent": "Validate the questions block of a document (one recommended option first, 2-4 options, unique ids, optional required sources) and emit ArtifactData batch files for skills/decisions-page",
-      "status": "ready",
+      "status": "experimental",
       "tags": [
         "decisions",
         "questions",

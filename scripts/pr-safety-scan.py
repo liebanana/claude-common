@@ -15,7 +15,7 @@ The private-term list is NOT in this repo (it would leak exactly what it protect
 the host's gitignored registry: `private_terms` (and optional `allow_terms`) in
 sync/consumers.local.json, or the file named by $CLAUDE_COMMON_MANIFEST. Terms match as whole words,
 case-insensitive. Generated files (index.json, CATALOG.md, research/INDEX.md) are skipped: they are
-rebuilt from sources that are scanned.
+rebuilt from sources that are scanned. So is this scanner's own test, whose fixtures are fake on purpose.
 
 Usage:  gh pr diff 12 | python3 scripts/pr-safety-scan.py [--registry FILE] [--json]
 Exit:   0 = clean, 1 = findings, 2 = usage error.
@@ -32,6 +32,7 @@ _KEY_VALUE_RE = re.compile(r"(?i)\b(?:[a-z0-9_]*(?:token|secret|passw(?:or)?d|ap
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GENERATED = {"index.json", "CATALOG.md", "research/INDEX.md"}
+FIXTURES = {"tests/pr-safety-scan-test.sh"}  # deliberately fake findings
 
 # redact.py's bare-hex rule exists to scrub logs; in a diff it flags every git SHA, so drop it here.
 _SECRETS = re.compile("|".join(f"(?:{p})" for p in _SECRET_PATTERNS if p != r"\b[0-9a-f]{32,}\b")
@@ -78,7 +79,7 @@ def scan(diff, terms, allow):
     private = re.compile(r"(?i)(?<![\w-])(?:" + "|".join(re.escape(t) for t in terms) + r")(?![\w-])") if terms else None
     findings = []
     for path, n, text in added_lines(diff):
-        if path in GENERATED:
+        if path in GENERATED or path in FIXTURES:
             continue
         probe = text
         for a in allow:

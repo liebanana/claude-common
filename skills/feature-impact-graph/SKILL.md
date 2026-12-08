@@ -12,7 +12,7 @@ tags: [skill, dependency-graph, impact-analysis, testing, consistency]
 
 A feature is never one file: change a rule and its two sides, its UI, tests and docs change too. Agents forget the
 neighbours. A small graph makes the neighbours queryable. Tool: `scripts/impact-graph.mjs` (zero deps, node >= 18) — copy it into the
-project (e.g. `tools/impact.mjs`) or call it from `~/repos/claude-common/scripts/`.
+project (e.g. `tools/impact.mjs`) or call it from `$CLAUDE_COMMON_DIR/scripts/` (default `~/repos/claude-common`).
 
 ## Setup (once per project)
 

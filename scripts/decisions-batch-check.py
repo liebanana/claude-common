@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# meta: id=decisions-batch-check kind=script group="Save tokens / work efficiently" status=ready tags=decisions,questions,validation,artifact,db intent="Validate the questions block of a document (one recommended option first, 2-4 options, unique ids, optional required sources) and emit ArtifactData batch files for skills/decisions-page"
+# meta: id=decisions-batch-check kind=script group="Save tokens / work efficiently" status=experimental tags=decisions,questions,validation,artifact,db intent="Validate the questions block of a document (one recommended option first, 2-4 options, unique ids, optional required sources) and emit ArtifactData batch files for skills/decisions-page"
 """decisions-batch-check.py - pull questions out of a document, validate them, build the batch for the decisions page.
 
 Usage: python3 scripts/decisions-batch-check.py <doc.md> <group> <start_order> <out_dir> [--require-sources [--sources-root DIR]]

@@ -15,7 +15,7 @@ Put them on one persistent artifact page; in chat give **the link and one line**
 
 Needs the Artifact tool (publish) + `artifact-capabilities` skill (declare the `db` capability) + `ArtifactData` (read/write rows).
 
-## Templates (`~/repos/claude-common/templates/decisions-page/`)
+## Templates (`$CLAUDE_COMMON_DIR/templates/decisions-page/`, default `~/repos/claude-common`)
 
 | File | Use | Collections |
 |---|---|---|
