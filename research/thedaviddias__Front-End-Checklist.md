@@ -1,7 +1,7 @@
-# thedaviddias/Front-End-Checklist  ·  ⭐74568  ·  skip  ·  stable
-https://github.com/thedaviddias/Front-End-Checklist · pushed 2026-10-06 · triaged 2026-10-26 · seen on github
+# thedaviddias/Front-End-Checklist  ·  ⭐74748  ·  watch  ·  stable
+https://github.com/thedaviddias/Front-End-Checklist · triaged 2026-11-16 · seen on github
 
-**What it is:** Web-dev checklist with a hosted MCP server.
-**Reusable for us:** none (domain-specific)
-**Token / effectiveness angle:** n/a
-**How to adopt:** skip
+**What it is:** 386-rule front-end quality checklist with hosted MCP server (11 tools) for agent audits
+**Reusable for us:** Rule corpus could back a11y/quality assertions in §7 fidelity gates
+**Token / effectiveness angle:** Queryable rules instead of pasting checklists
+**How to adopt:** Watch; trial MCP in a UI repo

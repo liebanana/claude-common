@@ -1,7 +1,7 @@
-# cheaper-inference/OmniRoute  ·  ⭐83842  ·  skip  ·  emerging
-https://github.com/cheaper-inference/OmniRoute · pushed 2026-11-02 · triaged 2026-11-02 · seen on github
+# cheaper-inference/OmniRoute  ·  ⭐87979  ·  skip  ·  stable
+https://github.com/cheaper-inference/OmniRoute · triaged 2026-11-16 · seen on github
 
-**What it is:** Free-tier AI gateway aggregating providers; routing/cost angle but ToS-risky and out of scope.
-**Reusable for us:** none
+**What it is:** MIT AI gateway routing across hundreds of providers/free tiers
+**Reusable for us:** none — provider aggregation, reliability/ToS risk
 **Token / effectiveness angle:** n/a
 **How to adopt:** skip

@@ -1,7 +1,7 @@
-# career-ops-hq/career-ops  ·  ⭐77484  ·  skip  ·  emerging
-https://github.com/career-ops-hq/career-ops · pushed 2026-10-26 · triaged 2026-10-26 · seen on github
+# career-ops-hq/career-ops  ·  ⭐82987  ·  skip  ·  stable
+https://github.com/career-ops-hq/career-ops · triaged 2026-11-16 · seen on github
 
-**What it is:** Job scanning/scoring agent on Claude Code.
-**Reusable for us:** none
+**What it is:** AI job-search/scoring agent
+**Reusable for us:** none — off-mission
 **Token / effectiveness angle:** n/a
 **How to adopt:** skip
