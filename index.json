@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-14",
   "note": "Machine index. Query with jq, e.g.: jq -r '.assets[]|select(.tags|index(\"tokens\"))|.path' index.json ; jq -r '.research[]|select(.maturity==\"trending\")|.repo' index.json ; jq -r '.research[]|select((.sources|length)>1)|.repo' index.json",
   "assets": [
     {
@@ -1153,6 +1153,33 @@
       "note": "research/browser-use__browser-use.md"
     },
     {
+      "repo": "pingdotgg/t3code",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 100194,
+      "url": "https://github.com/pingdotgg/t3code",
+      "pushed": "2026-12-14",
+      "triaged": "2026-12-14",
+      "intent": "Desktop/web/phone control plane for coding agents, with per-thread worktrees",
+      "tags": [
+        "orchestration",
+        "remote",
+        "worktree",
+        "claude-code"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 100194,
+        "pushed": "2026-12-14",
+        "repo_age_days": 308
+      },
+      "maturity": "trending",
+      "note": "research/pingdotgg__t3code.md"
+    },
+    {
       "repo": "Leonxlnx/taste-skill",
       "verdict": "watch",
       "status": "recommended",
@@ -1656,6 +1683,32 @@
       "note": "research/safishamsi__graphify.md"
     },
     {
+      "repo": "hindsightai/hindsight",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 73027,
+      "url": "https://github.com/hindsightai/hindsight",
+      "pushed": "2026-12-14",
+      "triaged": "2026-12-14",
+      "intent": "Agent memory server with per-repo memory for coding agents (retain/recall/reflect, MCP)",
+      "tags": [
+        "memory",
+        "mcp",
+        "claude-code"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 7709,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/hindsightai__hindsight.md"
+    },
+    {
       "repo": "rtk-ai/rtk",
       "verdict": "adopt",
       "status": "recommended",
@@ -1843,6 +1896,31 @@
       "note": "research/addyosmani__agent-skills.md"
     },
     {
+      "repo": "HKUDS/DeepTutor",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 67399,
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "pushed": "2026-12-14",
+      "triaged": "2026-12-14",
+      "intent": "AI tutoring app",
+      "tags": [
+        "education",
+        "app"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 67399,
+        "pushed": "2026-12-14",
+        "repo_age_days": 350
+      },
+      "maturity": "stable",
+      "note": "research/HKUDS__DeepTutor.md"
+    },
+    {
       "repo": "gsd-build/get-shit-done",
       "verdict": "skip",
       "stars": 64595,
@@ -1869,6 +1947,32 @@
       "maturity": "experimental",
       "status": "recommended",
       "note": "research/gsd-build__get-shit-done.md"
+    },
+    {
+      "repo": "sansan0/TrendRadar",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 64377,
+      "url": "https://github.com/sansan0/TrendRadar",
+      "pushed": "2026-12-06",
+      "triaged": "2026-12-14",
+      "intent": "News and trend monitor with MCP and push alerts",
+      "tags": [
+        "monitoring",
+        "mcp",
+        "news"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 64377,
+        "pushed": "2026-12-06",
+        "repo_age_days": 595
+      },
+      "maturity": "stable",
+      "note": "research/sansan0__TrendRadar.md"
     },
     {
       "repo": "microsoft/AI-For-Beginners",
@@ -1921,6 +2025,31 @@
       "note": "research/upstash__context7.md"
     },
     {
+      "repo": "Niko1221/Strata",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 63228,
+      "url": "https://github.com/Niko1221/Strata",
+      "pushed": "2026-12-14",
+      "triaged": "2026-12-14",
+      "intent": "Local LLM inference engine with memory-tiered model packs",
+      "tags": [
+        "local-llm",
+        "inference"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 9653,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/Niko1221__Strata.md"
+    },
+    {
       "repo": "tt-a1i/archify",
       "verdict": "skip",
       "status": "recommended",
@@ -1968,6 +2097,31 @@
       },
       "maturity": "stable",
       "note": "research/microsoft__autogen.md"
+    },
+    {
+      "repo": "rust-unofficial/awesome-rust",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 61411,
+      "url": "https://github.com/rust-unofficial/awesome-rust",
+      "pushed": "2026-12-14",
+      "triaged": "2026-12-14",
+      "intent": "Curated list of Rust libraries",
+      "tags": [
+        "awesome-list",
+        "rust"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 61411,
+        "pushed": "2026-12-14",
+        "repo_age_days": 4533
+      },
+      "maturity": "stable",
+      "note": "research/rust-unofficial__awesome-rust.md"
     },
     {
       "repo": "colbymchenry/codegraph",
@@ -2319,6 +2473,30 @@
       "note": "research/Imbad0202__academic-research-skills.md"
     },
     {
+      "repo": "reactive-resume/reactive-resume",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 46605,
+      "url": "https://github.com/reactive-resume/reactive-resume",
+      "pushed": "2026-12-13",
+      "triaged": "2026-12-14",
+      "intent": "Open-source resume builder",
+      "tags": [
+        "app"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 46605,
+        "pushed": "2026-12-13",
+        "repo_age_days": 2455
+      },
+      "maturity": "stable",
+      "note": "research/reactive-resume__reactive-resume.md"
+    },
+    {
       "repo": "pbakaus/impeccable",
       "verdict": "watch",
       "status": "recommended",
@@ -2427,6 +2605,30 @@
       "note": "research/wshobson__agents.md"
     },
     {
+      "repo": "pingcap/tidb",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 40833,
+      "url": "https://github.com/pingcap/tidb",
+      "pushed": "2026-12-14",
+      "triaged": "2026-12-14",
+      "intent": "Distributed SQL database",
+      "tags": [
+        "database"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 40833,
+        "pushed": "2026-12-14",
+        "repo_age_days": 4117
+      },
+      "maturity": "stable",
+      "note": "research/pingcap__tidb.md"
+    },
+    {
       "repo": "K-Dense-AI/scientific-agent-skills",
       "verdict": "watch",
       "status": "recommended",
@@ -2454,6 +2656,31 @@
       "note": "research/K-Dense-AI__scientific-agent-skills.md"
     },
     {
+      "repo": "2noise/ChatTTS",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 40066,
+      "url": "https://github.com/2noise/ChatTTS",
+      "pushed": "2026-04-10",
+      "triaged": "2026-12-14",
+      "intent": "Conversational text-to-speech model",
+      "tags": [
+        "tts",
+        "model"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 40066,
+        "pushed": "2026-04-10",
+        "repo_age_days": 930
+      },
+      "maturity": "stable",
+      "note": "research/2noise__ChatTTS.md"
+    },
+    {
       "repo": "cathrynlavery/diagram-design",
       "verdict": "watch",
       "status": "recommended",
@@ -2477,6 +2704,31 @@
       },
       "maturity": "trending",
       "note": "research/cathrynlavery__diagram-design.md"
+    },
+    {
+      "repo": "bytedance/UI-TARS-desktop",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 39592,
+      "url": "https://github.com/bytedance/UI-TARS-desktop",
+      "pushed": "2026-10-09",
+      "triaged": "2026-12-14",
+      "intent": "Multimodal GUI agent stack and desktop app",
+      "tags": [
+        "gui-agent",
+        "computer-use"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 39592,
+        "pushed": "2026-10-09",
+        "repo_age_days": 694
+      },
+      "maturity": "stable",
+      "note": "research/bytedance__UI-TARS-desktop.md"
     },
     {
       "repo": "tinyhumansai/openhuman",
@@ -3164,6 +3416,31 @@
       "note": "research/alibaba__open-code-review.md"
     },
     {
+      "repo": "langbot-app/LangBot",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 24679,
+      "url": "https://github.com/langbot-app/LangBot",
+      "pushed": "2026-12-14",
+      "triaged": "2026-12-14",
+      "intent": "Platform for AI bots in chat apps",
+      "tags": [
+        "chatbot",
+        "platform"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 4981,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "stable",
+      "note": "research/langbot-app__LangBot.md"
+    },
+    {
       "repo": "alibaba/page-agent",
       "verdict": "watch",
       "status": "recommended",
@@ -3716,6 +3993,58 @@
       "note": "research/millionco__react-doctor.md"
     },
     {
+      "repo": "BitterSecurity/Decepticon",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 13242,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "pushed": "2026-12-14",
+      "triaged": "2026-12-14",
+      "intent": "Autonomous red-team agent",
+      "tags": [
+        "security",
+        "red-team"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 3924,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/BitterSecurity__Decepticon.md"
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "verdict": "adopt",
+      "status": "recommended",
+      "stars": 12218,
+      "url": "https://github.com/RinDig/icm-architect",
+      "pushed": "2026-10-24",
+      "triaged": "2026-12-14",
+      "intent": "Agent skill: folder structure as agent architecture, with a no-memory walk test and link checker",
+      "tags": [
+        "skill",
+        "context",
+        "workspace",
+        "handover"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 5251,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/RinDig__icm-architect.md"
+    },
+    {
       "repo": "ConardLi/garden-skills",
       "verdict": "watch",
       "status": "recommended",
@@ -3740,6 +4069,32 @@
       },
       "maturity": "emerging",
       "note": "research/ConardLi__garden-skills.md"
+    },
+    {
+      "repo": "ethanplusai/sellbird",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 11133,
+      "url": "https://github.com/ethanplusai/sellbird",
+      "pushed": "2026-12-12",
+      "triaged": "2026-12-14",
+      "intent": "Outreach app driven from Claude Code; agent drafts, only the human can approve or send",
+      "tags": [
+        "agent-permissions",
+        "approval-gate",
+        "mcp"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 2271,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/ethanplusai__sellbird.md"
     },
     {
       "repo": "xbtlin/ai-berkshire",
@@ -4997,6 +5352,31 @@
       },
       "maturity": "trending",
       "note": "research/cbrock84__headcount.md"
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 1619,
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "pushed": "2026-12-11",
+      "triaged": "2026-12-14",
+      "intent": "Salesforce agent skills and plugins",
+      "tags": [
+        "skills",
+        "salesforce"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 404,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "stable",
+      "note": "research/forcedotcom__sf-skills.md"
     },
     {
       "repo": "AMAP-ML/LongHorizon-Harness",
