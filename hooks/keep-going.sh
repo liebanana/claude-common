@@ -55,6 +55,6 @@ n=0; [ "$active" = true ] && n=$(cat "$cnt_file" 2>/dev/null || echo 0)
 n=$((n + 1)); echo "$n" > "$cnt_file" 2>/dev/null
 log "block $n/$max"
 reason="Autonomous mode and no blocker declared (keep-going $n/$max). Next step in .oracle/status.json: $next
-Continue with it. A real blocker is only: a decision only the human can make, credentials/2FA, money, something irreversible, or a merge this repo's rules reserve for the human. For anything else decide provisionally and reversibly, on a branch, note the decision, and keep going.
+If that step is out of date, first rewrite .oracle/status.json with the real one (/oracle-status), then continue; otherwise continue with it. A real blocker is only: a decision only the human can make, credentials/2FA, money, something irreversible, or a merge this repo's rules reserve for the human. For anything else decide provisionally and reversibly, on a branch, note the decision, and keep going.
 If you are truly blocked, set blocked_on_human in .oracle/status.json and end your message with a line 'BLOCKED: <reason>'. If the work is finished, update next_step and end with a line 'DONE'."
 jq -n --arg r "$reason" '{decision: "block", reason: $r}'

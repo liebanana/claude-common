@@ -18,6 +18,7 @@ status "$OK_STATUS"
 run false "Should I continue with task 4?"
 blocks || _fail "offline + next_step + no marker should block (rc=$RC out=$OUT)"
 grep -q 'run task 4 of the plan' <<<"$OUT" || _fail "reason should quote next_step: $OUT"
+grep -q 'out of date' <<<"$OUT" || _fail "reason should cover a stale next_step: $OUT"
 
 touch "$T/online"; run false "Should I continue?"
 [ -z "$OUT" ] && [ "$RC" = 0 ] || _fail "fresh online flag should allow the stop: $OUT"
