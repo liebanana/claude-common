@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
-# meta: id=keep-going kind=hook group="Reusable Claude Code assets" status=experimental tags=hook,stop,autonomy,oracle intent="Stop hook: in autonomous mode, send the agent back to work when it stops without declaring BLOCKED or DONE and .oracle/status.json still names a next step (max 3 in a row)"
+# meta: id=keep-going kind=hook group="Reusable Claude Code assets" status=experimental tags=hook,stop,autonomy,oracle intent="Stop hook: in autonomous mode, send the agent back to work when it stops without declaring BLOCKED, DONE or WAITING and .oracle/status.json still names a next step (max 3 in a row)"
 # keep-going.sh — wire as a Stop hook. Stops an unattended session from idling on a "should I continue?",
 # a misunderstanding or a non-blocker. It sends the agent back (decision=block) only when ALL hold:
 #   1. autonomous mode: ~/.claude/.online absent or older than 4h (directive §1); a present user decides;
-#   2. the agent's last message has no line starting with BLOCKED:/BLOQUEADO: or DONE/TERMINADO
-#      (uppercase, may be bold); those are how an agent says "stop is intended";
+#   2. the agent's last message has no line starting with BLOCKED:/BLOQUEADO:, DONE/TERMINADO or
+#      WAITING:/ESPERANDO: (uppercase, may be bold); those are how an agent says "stop is intended"
+#      (WAITING = only background work it started is pending, and that work will notify it);
 #   3. $CLAUDE_PROJECT_DIR/.oracle/status.json has a non-empty next_step, owner != human and
 #      blocked_on_human/blocked_on_luis .flag != true;
 #   4. fewer than CLAUDE_COMMON_KEEP_GOING_MAX (default 3) consecutive hook-driven continuations; the
@@ -38,6 +39,9 @@ if [ -z "$last" ]; then
 fi
 grep -qE '^[[:space:]>*_]*(BLOCKED|BLOQUEADO)[*_]*[[:space:]]*:' <<<"$last" && allow "declared blocked"
 grep -qE '^[[:space:]>*_]*(DONE|TERMINADO)[*_]*[[:space:]]*([.:!]|$)' <<<"$last" && allow "declared done"
+# WAITING:/ESPERANDO: = the agent is idle only because background work it started (subagents, test runs)
+# will notify it; re-prompting then just produces "still waiting" noise for the user (owner, 2026-12-16).
+grep -qE '^[[:space:]>*_]*(WAITING|ESPERANDO)[*_]*[[:space:]]*:' <<<"$last" && allow "declared waiting"
 
 st="$dir/.oracle/status.json"
 [ -f "$st" ] || allow "no status file"
@@ -56,5 +60,5 @@ n=$((n + 1)); echo "$n" > "$cnt_file" 2>/dev/null
 log "block $n/$max"
 reason="Autonomous mode and no blocker declared (keep-going $n/$max). Next step in .oracle/status.json: $next
 If that step is out of date, first rewrite .oracle/status.json with the real one (/oracle-status), then continue; otherwise continue with it. A real blocker is only: a decision only the human can make, credentials/2FA, money, something irreversible, or a merge this repo's rules reserve for the human. For anything else decide provisionally and reversibly, on a branch, note the decision, and keep going.
-If you are truly blocked, set blocked_on_human in .oracle/status.json and end your message with a line 'BLOCKED: <reason>'. If the work is finished, update next_step and end with a line 'DONE'."
+If you are truly blocked, set blocked_on_human in .oracle/status.json and end your message with a line 'BLOCKED: <reason>'. If the work is finished, update next_step and end with a line 'DONE'. If you are idle only because background work you started (subagents, test runs) will notify you, end with a line 'WAITING: <what>'."
 jq -n --arg r "$reason" '{decision: "block", reason: $r}'
