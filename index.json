@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-16",
   "note": "Machine index. Query with jq, e.g.: jq -r '.assets[]|select(.tags|index(\"tokens\"))|.path' index.json ; jq -r '.research[]|select(.maturity==\"trending\")|.repo' index.json ; jq -r '.research[]|select((.sources|length)>1)|.repo' index.json",
   "assets": [
     {
@@ -435,6 +435,20 @@
         "performance",
         "verification",
         "gates"
+      ]
+    },
+    {
+      "id": "keep-going",
+      "kind": "hook",
+      "path": "hooks/keep-going.sh",
+      "group": "Reusable Claude Code assets",
+      "intent": "Stop hook: in autonomous mode, send the agent back to work when it stops without declaring BLOCKED or DONE and .oracle/status.json still names a next step (max 3 in a row)",
+      "status": "experimental",
+      "tags": [
+        "hook",
+        "stop",
+        "autonomy",
+        "oracle"
       ]
     },
     {
