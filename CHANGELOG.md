@@ -5,6 +5,12 @@ consumers pin to a tag via `scripts/sync-consumers.sh`.
 
 ## [Unreleased]
 
+### Added
+- `hooks/keep-going.sh` (experimental, hand-wired Stop hook): in autonomous mode, an agent that stops without `BLOCKED:`/`DONE` while `.oracle/status.json` names a next step is sent back to work, at most 3 times in a row. Test: `tests/keep-going-test.sh`.
+
+### Changed
+- Directive §3: a deliberate stop ends with a `BLOCKED: <reason>` or `DONE` line; non-blockers are decided provisionally and reversibly instead of stopping.
+
 ## [v1.7.0] - 2026-12-08
 
 - ways of working from consumer projects; inbound-PR review hook
