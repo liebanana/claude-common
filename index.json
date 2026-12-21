@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-21",
   "note": "Machine index. Query with jq, e.g.: jq -r '.assets[]|select(.tags|index(\"tokens\"))|.path' index.json ; jq -r '.research[]|select(.maturity==\"trending\")|.repo' index.json ; jq -r '.research[]|select((.sources|length)>1)|.repo' index.json",
   "assets": [
     {
@@ -1133,6 +1133,33 @@
       "note": "research/google-gemini__gemini-cli.md"
     },
     {
+      "repo": "pingdotgg/t3code",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 107316,
+      "url": "https://github.com/pingdotgg/t3code",
+      "pushed": "2026-12-21",
+      "triaged": "2026-12-21",
+      "intent": "Open-source control plane/UI for coding agents (Claude Code, Codex, ACP) with desktop/web/phone clients, remote via Tailscale",
+      "tags": [
+        "claude-code",
+        "remote",
+        "ui",
+        "acp"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 107316,
+        "pushed": "2026-12-21",
+        "repo_age_days": 315
+      },
+      "maturity": "trending",
+      "note": "research/pingdotgg__t3code.md"
+    },
+    {
       "repo": "browser-use/browser-use",
       "verdict": "watch",
       "stars": 101719,
@@ -1223,6 +1250,32 @@
       },
       "maturity": "trending",
       "note": "research/paperclipai__paperclip.md"
+    },
+    {
+      "repo": "KnowifyLab/Understand-Anything",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 97258,
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "pushed": "2026-12-21",
+      "triaged": "2026-12-21",
+      "intent": "Claude Code plugin (/understand) turning a codebase/docs into an interactive knowledge graph",
+      "tags": [
+        "plugin",
+        "code-understanding",
+        "knowledge-graph"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 97258,
+        "pushed": "2026-12-21",
+        "repo_age_days": 281
+      },
+      "maturity": "trending",
+      "note": "research/KnowifyLab__Understand-Anything.md"
     },
     {
       "repo": "Egonex-AI/Understand-Anything",
@@ -1798,6 +1851,30 @@
       "note": "research/DietrichGebert__ponytail.md"
     },
     {
+      "repo": "HKUDS/DeepTutor",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 68572,
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "pushed": "2026-12-21",
+      "triaged": "2026-12-21",
+      "intent": "Personalized AI tutoring app",
+      "tags": [
+        "app"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 68572,
+        "pushed": "2026-12-21",
+        "repo_age_days": 357
+      },
+      "maturity": "trending",
+      "note": "research/HKUDS__DeepTutor.md"
+    },
+    {
       "repo": "ComposioHQ/awesome-claude-skills",
       "verdict": "watch",
       "status": "recommended",
@@ -1869,6 +1946,30 @@
       "maturity": "experimental",
       "status": "recommended",
       "note": "research/gsd-build__get-shit-done.md"
+    },
+    {
+      "repo": "sansan0/TrendRadar",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 64593,
+      "url": "https://github.com/sansan0/TrendRadar",
+      "pushed": "2026-12-18",
+      "triaged": "2026-12-21",
+      "intent": "Public-opinion/trend monitor aggregator",
+      "tags": [
+        "app"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 64593,
+        "pushed": "2026-12-18",
+        "repo_age_days": 602
+      },
+      "maturity": "stable",
+      "note": "research/sansan0__TrendRadar.md"
     },
     {
       "repo": "microsoft/AI-For-Beginners",
@@ -1944,6 +2045,30 @@
       },
       "maturity": "trending",
       "note": "research/tt-a1i__archify.md"
+    },
+    {
+      "repo": "rust-unofficial/awesome-rust",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 61744,
+      "url": "https://github.com/rust-unofficial/awesome-rust",
+      "pushed": "2026-12-21",
+      "triaged": "2026-12-21",
+      "intent": "Curated Rust list",
+      "tags": [
+        "list"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 61744,
+        "pushed": "2026-12-21",
+        "repo_age_days": 4540
+      },
+      "maturity": "stable",
+      "note": "research/rust-unofficial__awesome-rust.md"
     },
     {
       "repo": "microsoft/autogen",
@@ -2120,6 +2245,31 @@
       "note": "research/rohitg00__ai-engineering-from-scratch.md"
     },
     {
+      "repo": "HKUDS/nanobot",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 50915,
+      "url": "https://github.com/HKUDS/nanobot",
+      "pushed": "2026-12-21",
+      "triaged": "2026-12-21",
+      "intent": "Lightweight open-source personal agent framework",
+      "tags": [
+        "agent",
+        "framework"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 50915,
+        "pushed": "2026-12-21",
+        "repo_age_days": 323
+      },
+      "maturity": "trending",
+      "note": "research/HKUDS__nanobot.md"
+    },
+    {
       "repo": "HKUDS/CLI-Anything",
       "verdict": "watch",
       "status": "recommended",
@@ -2292,6 +2442,30 @@
       "note": "research/Panniantong__Agent-Reach.md"
     },
     {
+      "repo": "reactive-resume/reactive-resume",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 46769,
+      "url": "https://github.com/reactive-resume/reactive-resume",
+      "pushed": "2026-12-19",
+      "triaged": "2026-12-21",
+      "intent": "Privacy-first resume builder",
+      "tags": [
+        "app"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 46769,
+        "pushed": "2026-12-19",
+        "repo_age_days": 2462
+      },
+      "maturity": "stable",
+      "note": "research/reactive-resume__reactive-resume.md"
+    },
+    {
       "repo": "Imbad0202/academic-research-skills",
       "verdict": "watch",
       "status": "recommended",
@@ -2427,6 +2601,55 @@
       "note": "research/wshobson__agents.md"
     },
     {
+      "repo": "pingcap/tidb",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 40848,
+      "url": "https://github.com/pingcap/tidb",
+      "pushed": "2026-12-21",
+      "triaged": "2026-12-21",
+      "intent": "Distributed SQL database marketed for agentic workloads",
+      "tags": [
+        "database"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 40848,
+        "pushed": "2026-12-21",
+        "repo_age_days": 4124
+      },
+      "maturity": "stable",
+      "note": "research/pingcap__tidb.md"
+    },
+    {
+      "repo": "ahujasid/mcp-for-blender",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 40457,
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "pushed": "2026-12-21",
+      "triaged": "2026-12-21",
+      "intent": "MCP server controlling Blender 3D from LLMs",
+      "tags": [
+        "mcp",
+        "blender"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 40457,
+        "pushed": "2026-12-21",
+        "repo_age_days": 654
+      },
+      "maturity": "stable",
+      "note": "research/ahujasid__mcp-for-blender.md"
+    },
+    {
       "repo": "K-Dense-AI/scientific-agent-skills",
       "verdict": "watch",
       "status": "recommended",
@@ -2452,6 +2675,30 @@
       },
       "maturity": "stable",
       "note": "research/K-Dense-AI__scientific-agent-skills.md"
+    },
+    {
+      "repo": "2noise/ChatTTS",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 40076,
+      "url": "https://github.com/2noise/ChatTTS",
+      "pushed": "2026-04-10",
+      "triaged": "2026-12-21",
+      "intent": "Generative speech model",
+      "tags": [
+        "tts"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 40076,
+        "pushed": "2026-04-10",
+        "repo_age_days": 937
+      },
+      "maturity": "stable",
+      "note": "research/2noise__ChatTTS.md"
     },
     {
       "repo": "cathrynlavery/diagram-design",
@@ -6479,6 +6726,130 @@
       },
       "maturity": "trending",
       "note": "research/kunkundi__crossdesk.md"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "pushed": "",
+      "triaged": "2026-12-21",
+      "intent": "Autonomous offensive-security (red team) agent; off-mission and dual-use",
+      "tags": [
+        "security",
+        "offensive"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 9491,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "experimental",
+      "note": "research/BitterSecurity__Decepticon.md"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "pushed": "",
+      "triaged": "2026-12-21",
+      "intent": "Motion-design/video skill for coding agents (cinetic-studio)",
+      "tags": [
+        "skill",
+        "video"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 4287,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/Leonxlnx__cinetic.md"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "pushed": "",
+      "triaged": "2026-12-21",
+      "intent": "Google's official Gemini API skills library; evals show skills close model-knowledge gaps",
+      "tags": [
+        "skills",
+        "gemini",
+        "api-docs"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 2090,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/google-gemini__gemini-skills.md"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/fastrepl/anarlog",
+      "pushed": "",
+      "triaged": "2026-12-21",
+      "intent": "Local-first AI meeting notepad app",
+      "tags": [
+        "app"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 1326,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "trending",
+      "note": "research/fastrepl__anarlog.md"
+    },
+    {
+      "repo": "deepseek-ai/3FS",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 0,
+      "url": "https://github.com/deepseek-ai/3FS",
+      "pushed": "",
+      "triaged": "2026-12-21",
+      "intent": "Distributed file system for AI training",
+      "tags": [
+        "infra"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars_period": 419,
+        "period": "weekly",
+        "trending": true
+      },
+      "maturity": "stable",
+      "note": "research/deepseek-ai__3FS.md"
     }
   ]
 }
