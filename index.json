@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-28",
   "note": "Machine index. Query with jq, e.g.: jq -r '.assets[]|select(.tags|index(\"tokens\"))|.path' index.json ; jq -r '.research[]|select(.maturity==\"trending\")|.repo' index.json ; jq -r '.research[]|select((.sources|length)>1)|.repo' index.json",
   "assets": [
     {
@@ -1089,6 +1089,31 @@
       "note": "research/TauricResearch__TradingAgents.md"
     },
     {
+      "repo": "pingdotgg/t3code",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 115078,
+      "url": "https://github.com/pingdotgg/t3code",
+      "pushed": "2026-12-28",
+      "triaged": "2026-12-28",
+      "intent": "Desktop/web/phone front end for controlling coding agents on your machine",
+      "tags": [
+        "remote-control",
+        "ui",
+        "worktrees"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 115074,
+        "repo_age_days": 322
+      },
+      "maturity": "trending",
+      "note": "research/pingdotgg__t3code.md"
+    },
+    {
       "repo": "farion1231/cc-switch",
       "verdict": "watch",
       "stars": 111242,
@@ -1198,6 +1223,31 @@
       "note": "research/nextlevelbuilder__ui-ux-pro-max-skill.md"
     },
     {
+      "repo": "KnowifyLab/Understand-Anything",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 98035,
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "pushed": "2026-12-27",
+      "triaged": "2026-12-28",
+      "intent": "Turn a codebase/docs into an interactive knowledge graph for Q&A",
+      "tags": [
+        "code-graph",
+        "context"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 98035,
+        "pushed": "2026-12-27",
+        "repo_age_days": 288
+      },
+      "maturity": "trending",
+      "note": "research/KnowifyLab__Understand-Anything.md"
+    },
+    {
       "repo": "paperclipai/paperclip",
       "verdict": "skip",
       "status": "recommended",
@@ -1223,31 +1273,6 @@
       },
       "maturity": "trending",
       "note": "research/paperclipai__paperclip.md"
-    },
-    {
-      "repo": "Egonex-AI/Understand-Anything",
-      "verdict": "watch",
-      "status": "recommended",
-      "stars": 95756,
-      "url": "https://github.com/Egonex-AI/Understand-Anything",
-      "pushed": "2026-11-25",
-      "triaged": "2026-12-07",
-      "intent": "Turn a codebase/docs into an interactive knowledge graph for Q&A",
-      "tags": [
-        "code-graph",
-        "context"
-      ],
-      "source": "github",
-      "sources": [
-        "github"
-      ],
-      "signals": {
-        "stars": 95756,
-        "pushed": "2026-11-25",
-        "repo_age_days": 267
-      },
-      "maturity": "trending",
-      "note": "research/Egonex-AI__Understand-Anything.md"
     },
     {
       "repo": "Ebony-Vinyl/dsh-our-free-model",
@@ -1757,6 +1782,29 @@
       "note": "research/shanraisshan__claude-code-best-practice.md"
     },
     {
+      "repo": "HKUDS/DeepTutor",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 69642,
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "pushed": "2026-12-28",
+      "triaged": "2026-12-28",
+      "intent": "Personalized tutoring application",
+      "tags": [
+        "education"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 69642,
+        "repo_age_days": 364
+      },
+      "maturity": "stable",
+      "note": "research/HKUDS__DeepTutor.md"
+    },
+    {
       "repo": "shareAI-lab/learn-claude-code",
       "verdict": "watch",
       "stars": 69240,
@@ -1841,6 +1889,30 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/addyosmani__agent-skills.md"
+    },
+    {
+      "repo": "sansan0/TrendRadar",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 64901,
+      "url": "https://github.com/sansan0/TrendRadar",
+      "pushed": "2026-12-26",
+      "triaged": "2026-12-28",
+      "intent": "Trend and public-opinion monitor with AI filtering and push alerts",
+      "tags": [
+        "news",
+        "monitoring"
+      ],
+      "source": "github",
+      "sources": [
+        "github"
+      ],
+      "signals": {
+        "stars": 64900,
+        "repo_age_days": 609
+      },
+      "maturity": "stable",
+      "note": "research/sansan0__TrendRadar.md"
     },
     {
       "repo": "gsd-build/get-shit-done",
@@ -2044,6 +2116,29 @@
       },
       "maturity": "stable",
       "note": "research/router-for-me__CLIProxyAPI.md"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 55664,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "pushed": "2026-12-28",
+      "triaged": "2026-12-28",
+      "intent": "Large community skill library with a local catalog/selection tool",
+      "tags": [
+        "skills",
+        "catalog"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 55664
+      },
+      "maturity": "trending",
+      "note": "research/sickn33__agentic-awesome-skills.md"
     },
     {
       "repo": "headroomlabs-ai/headroom",
@@ -2397,6 +2492,29 @@
       },
       "maturity": "trending",
       "note": "research/ayghri__i-have-adhd.md"
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 44509,
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "pushed": "2026-12-27",
+      "triaged": "2026-12-28",
+      "intent": "Agent for investment research, backtesting and paper trading",
+      "tags": [
+        "trading",
+        "finance"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 44509
+      },
+      "maturity": "trending",
+      "note": "research/HKUDS__Vibe-Trading.md"
     },
     {
       "repo": "wshobson/agents",
@@ -2877,6 +2995,30 @@
       },
       "maturity": "stable",
       "note": "research/oraios__serena.md"
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 30716,
+      "url": "https://github.com/mlflow/mlflow",
+      "pushed": "2026-12-28",
+      "triaged": "2026-12-28",
+      "intent": "Open source tracing, evaluation and monitoring platform for agents and LLM apps",
+      "tags": [
+        "observability",
+        "eval",
+        "tracing"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 30716
+      },
+      "maturity": "stable",
+      "note": "research/mlflow__mlflow.md"
     },
     {
       "repo": "QwenLM/qwen-code",
@@ -3367,6 +3509,30 @@
       "note": "research/DeusData__codebase-memory-mcp.md"
     },
     {
+      "repo": "Thysrael/Horizon",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 22272,
+      "url": "https://github.com/Thysrael/Horizon",
+      "pushed": "2026-12-28",
+      "triaged": "2026-12-28",
+      "intent": "AI news radar: multi-source collection, rubric scoring and dedup into briefings",
+      "tags": [
+        "news",
+        "discovery",
+        "dedup"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 22272
+      },
+      "maturity": "trending",
+      "note": "research/Thysrael__Horizon.md"
+    },
+    {
       "repo": "ag-ui-protocol/ag-ui",
       "verdict": "skip",
       "status": "recommended",
@@ -3644,6 +3810,53 @@
       "note": "research/earthtojake__text-to-cad.md"
     },
     {
+      "repo": "fastrepl/anarlog",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 15071,
+      "url": "https://github.com/fastrepl/anarlog",
+      "pushed": "2026-12-28",
+      "triaged": "2026-12-28",
+      "intent": "Local-first AI meeting notepad (desktop app)",
+      "tags": [
+        "notes",
+        "desktop"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 15071
+      },
+      "maturity": "stable",
+      "note": "research/fastrepl__anarlog.md"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 14998,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "pushed": "2026-12-26",
+      "triaged": "2026-12-28",
+      "intent": "Skill for making launch/motion videos from code with a coding agent",
+      "tags": [
+        "skills",
+        "motion",
+        "video"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 14998
+      },
+      "maturity": "trending",
+      "note": "research/Leonxlnx__cinetic.md"
+    },
+    {
       "repo": "backnotprop/plannotator",
       "verdict": "watch",
       "status": "recommended",
@@ -3695,6 +3908,55 @@
       "note": "research/yusufkaraaslan__Skill_Seekers.md"
     },
     {
+      "repo": "kalil0321/reverse-api-engineer",
+      "verdict": "adopt",
+      "status": "recommended",
+      "stars": 14446,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "pushed": "2026-12-28",
+      "triaged": "2026-12-28",
+      "intent": "CLI that records website traffic and has a coding agent generate a typed API client",
+      "tags": [
+        "api",
+        "browser",
+        "cli",
+        "codegen"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 14446
+      },
+      "maturity": "trending",
+      "note": "research/kalil0321__reverse-api-engineer.md"
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 13587,
+      "url": "https://github.com/NVIDIA/garak",
+      "pushed": "2026-12-22",
+      "triaged": "2026-12-28",
+      "intent": "LLM vulnerability scanner (prompt injection, data leakage and more)",
+      "tags": [
+        "security",
+        "red-team",
+        "eval"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 13587
+      },
+      "maturity": "stable",
+      "note": "research/NVIDIA__garak.md"
+    },
+    {
       "repo": "millionco/react-doctor",
       "verdict": "skip",
       "stars": 13279,
@@ -3714,6 +3976,29 @@
       "status": "recommended",
       "maturity": "stable",
       "note": "research/millionco__react-doctor.md"
+    },
+    {
+      "repo": "deepseek-ai/3FS",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 13029,
+      "url": "https://github.com/deepseek-ai/3FS",
+      "pushed": "2026-12-25",
+      "triaged": "2026-12-28",
+      "intent": "Distributed file system for AI training and inference clusters",
+      "tags": [
+        "storage",
+        "infra"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 13029
+      },
+      "maturity": "stable",
+      "note": "research/deepseek-ai__3FS.md"
     },
     {
       "repo": "ConardLi/garden-skills",
@@ -3843,6 +4128,29 @@
       },
       "maturity": "trending",
       "note": "research/zubair-trabzada__geo-seo-claude.md"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "verdict": "skip",
+      "status": "recommended",
+      "stars": 10209,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "pushed": "2026-12-28",
+      "triaged": "2026-12-28",
+      "intent": "Agent skills that generate 2D game art and browser games",
+      "tags": [
+        "skills",
+        "gamedev"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 10209
+      },
+      "maturity": "trending",
+      "note": "research/0x0funky__agent-sprite-forge.md"
     },
     {
       "repo": "LaurieWired/GhidraMCP",
@@ -3997,6 +4305,30 @@
       },
       "maturity": "trending",
       "note": "research/advaitpaliwal__feynman.md"
+    },
+    {
+      "repo": "Jakubantalik/transitions.dev",
+      "verdict": "watch",
+      "status": "recommended",
+      "stars": 8485,
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "pushed": "2026-12-27",
+      "triaged": "2026-12-28",
+      "intent": "UI transition library, skills and a deterministic motion scanner",
+      "tags": [
+        "ui",
+        "motion",
+        "skills"
+      ],
+      "source": "github-trending",
+      "sources": [
+        "github-trending"
+      ],
+      "signals": {
+        "stars": 8485
+      },
+      "maturity": "trending",
+      "note": "research/Jakubantalik__transitions.dev.md"
     },
     {
       "repo": "tile-ai/tilelang",
